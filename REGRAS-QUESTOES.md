@@ -11,6 +11,8 @@ Este guia vale para novas questões e revisões do simulado pessoal da Nathalia.
 - Use distratores plausíveis da mesma família de conceitos. Evite alternativas absurdas, pistas gramaticais e texto que entregue o gabarito.
 - Nas questões de conduta, ofereça ações que alguém poderia considerar no atendimento. Revise cada alternativa para conferir se exige a regra profissional para ser eliminada.
 - Dificulte pela distinção entre estruturas, termos e decisões próximos. O enunciado deve ter uma única melhor resposta; não use ambiguidade, informação omitida ou pegadinha de redação para criar dificuldade.
+- Em cada item difícil, marque a pista que decide o gabarito e revise se uma alternativa vizinha também poderia servir. Para condutas, faça o erro plausível falhar em um detalhe de posição, sequência, tempo, medida ou escopo profissional.
+- Varie estrutura e tema dentro dos sete domínios. Não concentre uma rodada inteira em definições ou na fórmula “cliente, idade, queixa”. Preserve inglês americano natural e tradução que mantenha a mesma pista.
 - Alterne formatos conforme a habilidade cobrada; não imponha porcentagem fixa nem transforme todo conceito em caso longo. Os prints de 13/11/2026 exemplificam sinônimo de lentigo solar, origem do subescapular, efeitos reflexos e artrite reumatoide.
 
 ## Resposta e fonte

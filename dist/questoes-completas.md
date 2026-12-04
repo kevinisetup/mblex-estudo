@@ -6,91 +6,91 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 ## Avaliação e plano
 
-### B26-053 · pain-report · Avançado
+### H26-053 · hard-pain-report · Superavançado
 
-**EN:** A client rates neck pain as 6 out of 10. Which SOAP field records that statement?
+**EN:** The client says, “My neck pain is six out of ten today.” Which SOAP section records the client’s statement?
 
-**PT:** O cliente classifica a dor cervical como 6 de 10. Qual campo SOAP registra esse relato?
+**PT:** O cliente diz: “Minha dor no pescoço está em seis de dez hoje.” Em qual parte do SOAP entra essa fala?
 
 - A. Subjective / Subjetivo **[correta no arquivo; embaralhada no app]**
 - B. Objective / Objetivo
 - C. Assessment / Avaliação
 - D. Plan / Plano
 
-**Fundamento:** It records what the client reports. / Registra o que o cliente relata.
+**Fundamento:** The subjective section records what the client reports. / Registra o que o cliente relata.
 
 **Outras alternativas:**
-- B: It records observed or measured findings. / Registra achados observados ou medidos.
-- C: It interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
-- D: It records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
+- B: The objective section records observed or measured findings. / Registra achados observados ou medidos.
+- C: The assessment section interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
+- D: The plan section records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
 
 **Fonte:** [ABMP · formulário SOAP](https://www.abmp.com/img/members/client_treatment/soap_notes.pdf)
 
-### B26-054 · measured-angle · Avançado
+### H26-054 · hard-measured-angle · Superavançado
 
-**EN:** A goniometer records 45 degrees of neck rotation. Which SOAP field contains the measurement?
+**EN:** A goniometer reads 45 degrees of cervical rotation while the client is seated. Which SOAP section records the measured angle?
 
-**PT:** Um goniômetro registra 45 graus de rotação cervical. Qual campo SOAP contém a medida?
+**PT:** O goniômetro marca 45 graus de rotação cervical com o cliente sentado. Em qual parte do SOAP entra a medida?
 
 - A. Objective / Objetivo **[correta no arquivo; embaralhada no app]**
 - B. Subjective / Subjetivo
 - C. Assessment / Avaliação
 - D. Plan / Plano
 
-**Fundamento:** It records observed or measured findings. / Registra achados observados ou medidos.
+**Fundamento:** The objective section records observed or measured findings. / Registra achados observados ou medidos.
 
 **Outras alternativas:**
-- B: It records what the client reports. / Registra o que o cliente relata.
-- C: It interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
-- D: It records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
+- B: The subjective section records what the client reports. / Registra o que o cliente relata.
+- C: The assessment section interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
+- D: The plan section records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
 
 **Fonte:** [ABMP · formulário SOAP](https://www.abmp.com/img/members/client_treatment/soap_notes.pdf)
 
-### B26-055 · clinical-interpretation · Superavançado
+### H26-055 · hard-clinical-interpretation · Superavançado
 
-**EN:** The note interprets a gap between active and passive range without naming a diagnosis. Which SOAP field fits?
+**EN:** The note compares the client’s reported function with measured motion and interprets the mismatch. Which SOAP section holds that interpretation?
 
-**PT:** A anotação interpreta diferença entre amplitude ativa e passiva sem dar diagnóstico. Qual campo SOAP corresponde?
+**PT:** A anotação compara a função relatada com a amplitude medida e interpreta a diferença. Em qual parte do SOAP entra essa interpretação?
 
 - A. Assessment / Avaliação **[correta no arquivo; embaralhada no app]**
 - B. Subjective / Subjetivo
 - C. Objective / Objetivo
 - D. Plan / Plano
 
-**Fundamento:** It interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
+**Fundamento:** The assessment section interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
 
 **Outras alternativas:**
-- B: It records what the client reports. / Registra o que o cliente relata.
-- C: It records observed or measured findings. / Registra achados observados ou medidos.
-- D: It records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
+- B: The subjective section records what the client reports. / Registra o que o cliente relata.
+- C: The objective section records observed or measured findings. / Registra achados observados ou medidos.
+- D: The plan section records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
 
 **Fonte:** [ABMP · formulário SOAP](https://www.abmp.com/img/members/client_treatment/soap_notes.pdf)
 
-### B26-056 · future-check · Avançado
+### H26-056 · hard-future-check · Superavançado
 
-**EN:** The practitioner records “recheck comfortable rotation next visit.” Which SOAP field fits?
+**EN:** The note specifies which movement to recheck at the next visit. Which SOAP section contains that future action?
 
-**PT:** O profissional registra “reavaliar rotação confortável na próxima visita”. Qual campo SOAP corresponde?
+**PT:** A anotação especifica qual movimento será reavaliado na próxima visita. Em qual parte do SOAP entra essa ação futura?
 
 - A. Plan / Plano **[correta no arquivo; embaralhada no app]**
 - B. Subjective / Subjetivo
 - C. Objective / Objetivo
 - D. Assessment / Avaliação
 
-**Fundamento:** It records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
+**Fundamento:** The plan section records intended treatment and follow-up. / Registra conduta prevista e acompanhamento.
 
 **Outras alternativas:**
-- B: It records what the client reports. / Registra o que o cliente relata.
-- C: It records observed or measured findings. / Registra achados observados ou medidos.
-- D: It interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
+- B: The subjective section records what the client reports. / Registra o que o cliente relata.
+- C: The objective section records observed or measured findings. / Registra achados observados ou medidos.
+- D: The assessment section interprets findings within professional scope. / Interpreta achados dentro do escopo profissional.
 
 **Fonte:** [ABMP · formulário SOAP](https://www.abmp.com/img/members/client_treatment/soap_notes.pdf)
 
-### B26-057 · self-moved-joint · Superavançado
+### H26-057 · hard-self-moved-joint · Superavançado
 
-**EN:** A client lifts the arm without help while the practitioner observes. Which assessment is this?
+**EN:** The client raises the arm without help while the therapist observes the motion. Which type of range test is this?
 
-**PT:** O cliente eleva o braço sem ajuda enquanto o profissional observa. Qual avaliação é essa?
+**PT:** O cliente levanta o braço sem ajuda enquanto o terapeuta observa. Que tipo de teste de amplitude é esse?
 
 - A. Active range of motion / Amplitude de movimento ativa **[correta no arquivo; embaralhada no app]**
 - B. Passive range of motion / Amplitude de movimento passiva
@@ -106,11 +106,11 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · movimentos articulares](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements)
 
-### B26-058 · examiner-moved-joint · Superavançado
+### H26-058 · hard-examiner-moved-joint · Superavançado
 
-**EN:** The practitioner moves a relaxed shoulder while the client does not assist. Which assessment is this?
+**EN:** The therapist moves a relaxed arm while the client supplies no effort. Which type of range test is this?
 
-**PT:** O profissional move um ombro relaxado sem ajuda do cliente. Qual avaliação é essa?
+**PT:** O terapeuta move o braço relaxado sem que o cliente faça força. Que tipo de teste de amplitude é esse?
 
 - A. Passive range of motion / Amplitude de movimento passiva **[correta no arquivo; embaralhada no app]**
 - B. Active range of motion / Amplitude de movimento ativa
@@ -126,11 +126,11 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · movimentos articulares](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements)
 
-### B26-059 · movement-against-force · Superavançado
+### H26-059 · hard-movement-against-force · Superavançado
 
-**EN:** A client abducts the arm while the practitioner applies an opposing force. Which assessment is this?
+**EN:** The client attempts shoulder abduction while the therapist applies opposing force. Which assessment is being performed?
 
-**PT:** O cliente abduz o braço enquanto o profissional aplica força contrária. Qual avaliação é essa?
+**PT:** O cliente tenta abduzir o ombro enquanto o terapeuta oferece força contrária. Qual avaliação está sendo feita?
 
 - A. Resisted movement / Movimento resistido **[correta no arquivo; embaralhada no app]**
 - B. Active range of motion / Amplitude de movimento ativa
@@ -146,769 +146,769 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · movimentos articulares](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements)
 
-### B26-060 · prone-lumbar-comfort · Superavançado
+### H26-060 · hard-prone-lumbar-comfort · Superavançado
 
-**EN:** A client lies prone and reports increased lumbar arching. Which initial support best addresses that position?
+**EN:** In prone position, a client’s lumbar curve increases and the lower back feels compressed. Where should a trial support go first?
 
-**PT:** O cliente deita de bruços e relata aumento da curvatura lombar. Qual apoio inicial responde melhor a essa posição?
+**PT:** De bruços, a curva lombar do cliente aumenta e a região parece comprimida. Onde testar primeiro um apoio?
 
 - A. Place a low bolster beneath the anterior pelvis and reassess comfort / Colocar apoio baixo sob a parte anterior da pelve e reavaliar o conforto **[correta no arquivo; embaralhada no app]**
-- B. Place a thick bolster beneath the posterior pelvis / Colocar apoio grosso sob a parte posterior da pelve
-- C. Add only a high pillow beneath the head / Adicionar apenas travesseiro alto sob a cabeça
-- D. Leave the lumbar area unsupported despite discomfort / Deixar a lombar sem apoio apesar do desconforto
+- B. Place a bolster beneath both ankles / Colocar apoio sob os dois tornozelos
+- C. Place a folded towel beneath the upper chest / Colocar toalha dobrada sob a parte alta do tórax
+- D. Place a bolster beneath the distal thighs / Colocar apoio sob a parte distal das coxas
 
 **Fundamento:** A low support under the anterior pelvis can reduce lumbar extension in prone. Recheck comfort rather than forcing one position. / Apoio baixo sob a parte anterior da pelve pode reduzir a extensão lombar em decúbito ventral. Reavalie o conforto.
 
 **Outras alternativas:**
-- B: That surface faces upward in prone and does not support the pelvis from below. / Essa superfície fica voltada para cima em decúbito ventral e não apoia a pelve por baixo.
-- C: Head height alone does not address lumbar arching. / A altura da cabeça sozinha não resolve o aumento da curvatura lombar.
-- D: The reported discomfort calls for an adjustment. / O desconforto relatado pede ajuste.
+- B: Ankle support is common in prone position but does not target the increased lumbar arch as directly. / Apoio nos tornozelos é comum de bruços, mas não responde tão diretamente ao aumento da curva lombar.
+- C: Chest support may change upper-body comfort; the complaint centers on lumbar extension. / Apoio torácico pode mudar o conforto superior; a queixa se concentra na extensão lombar.
+- D: Thigh support does not address the anterior pelvic tilt described as directly. / Apoiar as coxas não responde tão diretamente à inclinação anterior da pelve descrita.
 
 **Fonte:** [ABMP · apoio em decúbito ventral](https://www.abmp.com/massage-and-bodywork-magazine/issues/novemberdecember-2018/6-ways-bolster-budget)
 
-### B26-061 · supine-knee-support · Superavançado
+### H26-061 · hard-supine-knee-support · Superavançado
 
-**EN:** A client lies supine and feels pulling in the lower back with legs straight. Which first adjustment may improve comfort?
+**EN:** With the client supine and both legs straight, the lower back feels strained. Which first support change addresses the leg position?
 
-**PT:** O cliente deita de barriga para cima e sente tensão lombar com as pernas estendidas. Qual primeiro ajuste pode melhorar o conforto?
+**PT:** De barriga para cima, com as pernas estendidas, a lombar fica desconfortável. Qual primeiro ajuste de apoio responde à posição das pernas?
 
 - A. Support the knees in slight flexion and ask about symptoms / Apoiar os joelhos em leve flexão e perguntar sobre os sintomas **[correta no arquivo; embaralhada no app]**
-- B. Press both knees flat into the table / Pressionar os dois joelhos contra a maca
-- C. Raise only the head until the neck flexes sharply / Elevar só a cabeça até flexionar muito o pescoço
-- D. Keep the position unchanged until the session ends / Manter a posição até terminar a sessão
+- B. Support only the ankles while leaving the knees straight / Apoiar apenas os tornozelos e manter os joelhos estendidos
+- C. Place the bolster beneath the anterior pelvis / Colocar o apoio sob a parte anterior da pelve
+- D. Raise the upper chest while keeping the legs straight / Elevar o tórax e manter as pernas estendidas
 
 **Fundamento:** Mild knee support can reduce tension on the lower back in supine. The client’s response decides whether it helps. / Apoiar levemente os joelhos pode aliviar a tensão lombar em decúbito dorsal. A resposta do cliente determina se ajuda.
 
 **Outras alternativas:**
-- B: Forced extension can increase discomfort. / Extensão forçada pode aumentar o desconforto.
-- C: A neck change does not target the reported leg and back position. / Mudar o pescoço não resolve a posição das pernas e lombar.
-- D: The client has reported discomfort that needs reassessment. / O cliente relatou desconforto que pede reavaliação.
+- B: The question asks for an adjustment to the straight-leg position that strains the lower back. / A pergunta pede ajuste da posição de pernas estendidas que incomoda a lombar.
+- C: That placement is used for prone lumbar comfort, not beneath a supine pelvis. / Esse apoio pode ajudar de bruços, não sob a pelve de barriga para cima.
+- D: The raise the upper chest while keeping the legs straight leaves the leg position linked to the complaint unchanged. / Mantém a posição das pernas associada à queixa.
 
 **Fonte:** [ABMP · apoio em decúbito ventral](https://www.abmp.com/massage-and-bodywork-magazine/issues/novemberdecember-2018/6-ways-bolster-budget)
 
-### B26-062 · third-trimester-position · Superavançado
+### H26-062 · hard-third-trimester-position · Superavançado
 
-**EN:** During the third trimester, a client becomes dizzy lying flat on her back. Which setup is a safer starting point?
+**EN:** In the third trimester, a client gets dizzy while flat on the back. Which position should the practitioner try for the session?
 
-**PT:** No terceiro trimestre, a cliente fica tonta ao deitar de costas. Qual posição é um início mais seguro?
+**PT:** No terceiro trimestre, a cliente fica tonta de barriga para cima. Qual posição o profissional deve testar para a sessão?
 
 - A. Supported side-lying with ongoing comfort checks / Decúbito lateral apoiado com conferência contínua do conforto **[correta no arquivo; embaralhada no app]**
-- B. Prolonged flat supine with a pillow under the head / Decúbito dorsal plano prolongado com travesseiro sob a cabeça
-- C. Prone without space for the abdomen / Decúbito ventral sem espaço para o abdome
-- D. Any position if a consent form was signed / Qualquer posição se houver consentimento assinado
+- B. Stay flat supine with a small pillow beneath the knees / Manter decúbito dorsal plano com apoio pequeno sob os joelhos
+- C. Use prone position with only an ankle bolster / Deitar de bruços com apoio apenas nos tornozelos
+- D. Return to flat supine after the dizziness passes / Voltar ao decúbito dorsal plano quando a tontura passar
 
 **Fundamento:** Move out of the position that provokes dizziness. Supported side-lying allows reassessment of comfort and symptoms. / Saia da posição que provoca tontura. O decúbito lateral apoiado permite reavaliar conforto e sintomas.
 
 **Outras alternativas:**
-- B: A head pillow does not address the dizziness reported in supine. / Travesseiro sob a cabeça não resolve a tontura relatada nessa posição.
-- C: That position compresses the abdomen. / Essa posição comprime o abdome.
-- D: Consent does not remove the need to respond to symptoms. / Consentimento não elimina a necessidade de responder aos sintomas.
+- B: A knee pillow does not remove the position that provoked dizziness. / Apoio sob os joelhos não elimina a posição que provocou tontura.
+- C: An ankle bolster does not accommodate the abdomen in the third trimester. / Apoio nos tornozelos não acomoda o abdome no terceiro trimestre.
+- D: A transient improvement does not make prolonged flat supine positioning appropriate. / Melhora passageira não torna adequada a posição dorsal plana prolongada.
 
 **Fonte:** [Cleveland Clinic · massagem pré-natal](https://health.clevelandclinic.org/prenatal-massage)
 
-### B26-063 · repeatable-range · Superavançado
+### H26-063 · hard-repeatable-range · Superavançado
 
-**EN:** Neck rotation was measured seated last visit. Today the client is supine. How should the practitioner compare results?
+**EN:** Last week’s neck rotation was measured seated. Today it is measured lying down. Which step makes the comparison defensible?
 
-**PT:** A rotação cervical foi medida com o cliente sentado na última visita. Hoje ele está deitado. Como comparar os resultados?
+**PT:** A rotação cervical foi medida sentada na semana passada e deitada hoje. Qual passo torna a comparação defensável?
 
 - A. Repeat the measure in the same position or document the changed setup / Repetir a medida na mesma posição ou registrar a mudança de preparo **[correta no arquivo; embaralhada no app]**
-- B. Compare angles as if the setup were identical / Comparar os ângulos como se o preparo fosse igual
-- C. Replace the old number with today’s impression / Substituir a medida antiga pela impressão de hoje
-- D. Measure only the opposite side / Medir apenas o lado oposto
+- B. Use the same goniometer and compare the numbers without noting position / Usar o mesmo goniômetro e comparar os números sem registrar a posição
+- C. Average the seated and supine angles into one value / Fazer média dos ângulos sentado e deitado
+- D. Keep today’s angle and discard last week’s measure / Manter o ângulo de hoje e descartar a medida anterior
 
 **Fundamento:** Use comparable positions for range measurements or record the difference before interpreting change. / Use posições comparáveis ao medir amplitude ou registre a diferença antes de interpretar a mudança.
 
 **Outras alternativas:**
-- B: Different positions may affect the measure. / Posições diferentes podem afetar a medida.
-- C: An impression does not reproduce the measurement. / Impressão não reproduz a medida.
-- D: That does not repeat the target comparison. / Isso não repete a comparação principal.
+- B: The measurement setup changed even if the instrument did not. / A posição de medida mudou mesmo com o mesmo instrumento.
+- C: An average hides the change in test position. / A média esconde a mudança de posição no teste.
+- D: Both observations matter when their positions are identified. / As duas observações importam quando suas posições são identificadas.
 
 **Fonte:** [OpenStax · movimentos articulares](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements)
 
-### B26-064 · sharp-pain-during-movement · Superavançado
+### H26-064 · hard-sharp-pain-during-movement · Superavançado
 
-**EN:** During gentle movement, a client reports sudden sharp pain. What should the practitioner do first?
+**EN:** Sharp pain begins during a passive movement that had been comfortable. Which action comes before documenting range?
 
-**PT:** Durante movimento suave, o cliente relata dor aguda súbita. O que o profissional deve fazer primeiro?
+**PT:** Uma dor aguda aparece durante um movimento passivo que antes era confortável. Qual ação vem antes de anotar a amplitude?
 
 - A. Stop the provoking movement and reassess / Parar o movimento que provoca dor e reavaliar **[correta no arquivo; embaralhada no app]**
-- B. Push through to determine the full range / Forçar até medir toda a amplitude
-- C. Increase resistance to test strength / Aumentar a resistência para testar força
-- D. Record the event only after finishing / Registrar o episódio só depois de terminar
+- B. Reduce the range and continue without checking the pain / Reduzir a amplitude e continuar sem investigar a dor
+- C. Switch immediately to resisted testing in the same direction / Passar logo para teste resistido na mesma direção
+- D. Record the endpoint, then finish the planned motion / Anotar o limite e terminar o movimento planejado
 
 **Fundamento:** Sharp pain during a task is a reason to stop that task and reassess before deciding whether to continue. / Dor aguda durante uma tarefa pede parar e reavaliar antes de decidir se continua.
 
 **Outras alternativas:**
-- B: Forcing the painful movement may worsen the problem. / Forçar o movimento doloroso pode piorar o problema.
-- C: More load is inappropriate before reassessment. / Mais carga é inadequada antes de reavaliar.
-- D: Immediate response matters during the painful movement. / É preciso agir durante o movimento doloroso.
+- B: A sudden sharp response calls for stopping and reassessing first. / Dor aguda repentina pede interrupção e reavaliação antes.
+- C: More load should not precede reassessment of new sharp pain. / Mais carga não deve vir antes de reavaliar a dor aguda nova.
+- D: Completing the painful motion would repeat the provoking action. / Terminar o movimento doloroso repetiria o estímulo que provocou a dor.
 
-**Fonte:** [MedlinePlus · analgésicos](https://medlineplus.gov/painrelievers.html)
+**Fonte:** [ABMP · ajuste diante de dor aguda](https://www.abmp.com/Massage-and-Bodywork-Magazine/Issues/novemberdecember-2023/put-your-shoulder-into-it-part-2)
 
-### B26-065 · new-hand-tingling · Superavançado
+### H26-065 · hard-new-hand-tingling · Superavançado
 
-**EN:** Pressure near a client’s medial elbow causes tingling in the ring and little fingers. What should guide the next step?
+**EN:** Pressure near the medial elbow sends tingling into the little and ring fingers. Which immediate response fits that pattern?
 
-**PT:** Pressão perto da parte medial do cotovelo causa formigamento no anelar e no mínimo. O que orienta o próximo passo?
+**PT:** Pressão perto da parte medial do cotovelo causa formigamento nos dedos mínimo e anelar. Qual resposta imediata cabe nesse padrão?
 
 - A. Stop the local pressure and document the response / Parar a pressão local e registrar a resposta **[correta no arquivo; embaralhada no app]**
-- B. Increase pressure to release the nerve / Aumentar a pressão para soltar o nervo
-- C. Stretch the arm until tingling disappears / Alongar o braço até o formigamento sumir
-- D. Ignore it because the fingers are distant / Ignorar porque os dedos estão longe
+- B. Move the pressure slightly while the tingling continues / Deslocar um pouco a pressão enquanto o formigamento continua
+- C. Stretch the elbow before stopping local work / Alongar o cotovelo antes de parar o trabalho local
+- D. Finish the stroke and document the tingling afterward / Terminar a manobra e registrar o formigamento depois
 
 **Fundamento:** The distribution suggests irritation along the ulnar pathway. Stop the trigger and refer persistent symptoms for appropriate assessment. / A distribuição sugere irritação no trajeto ulnar. Pare o estímulo e encaminhe sintomas persistentes para avaliação.
 
 **Outras alternativas:**
-- B: More pressure is provoking the symptom. / Mais pressão provoca o sintoma.
-- C: Forcing a provoking position may worsen symptoms. / Forçar posição provocadora pode piorar os sintomas.
-- D: Nerve symptoms can be felt away from the pressure site. / Sintomas nervosos podem aparecer longe do ponto de pressão.
+- B: Persisting tingling calls for removing local pressure, not shifting it nearby. / Formigamento persistente pede retirar a pressão local, não movê-la para perto.
+- C: A stretch could add nerve irritation before the response is assessed. / O alongamento pode aumentar a irritação nervosa antes de avaliar a resposta.
+- D: Continuing pressure prolongs the symptom. / Manter a pressão prolonga o sintoma.
 
-**Fonte:** [MedlinePlus · dormência e formigamento](https://medlineplus.gov/ency/article/003206.htm)
+**Fonte:** [ABMP · sintomas neurológicos durante massagem](https://www.abmp.com/Massage-and-Bodywork-Magazine/Issues/novemberdecember-2023/put-your-shoulder-into-it-part-2)
 
-### B26-066 · reported-vs-measured-change · Superavançado
+### H26-066 · hard-reported-vs-measured-change · Superavançado
 
-**EN:** After two visits, the client says driving is easier; measured rotation remains 45 degrees. Which note is most accurate?
+**EN:** The client says driving is easier, but the same seated test still measures 45 degrees of neck rotation. Which record is accurate?
 
-**PT:** Após duas visitas, o cliente diz que dirigir ficou mais fácil; a rotação medida continua em 45 graus. Qual anotação é mais correta?
+**PT:** O cliente diz que dirigir ficou mais fácil, mas o mesmo teste sentado ainda mede 45 graus de rotação cervical. Qual registro é fiel?
 
 - A. Record improved function and unchanged measured range separately / Registrar a melhora funcional e a amplitude medida sem mudança separadamente **[correta no arquivo; embaralhada no app]**
-- B. Record improved range because driving feels easier / Registrar aumento da amplitude porque dirigir parece mais fácil
-- C. Discard the client report because the angle did not change / Descartar o relato porque o ângulo não mudou
-- D. Replace the angle with a verbal estimate / Substituir o ângulo por estimativa verbal
+- B. Record more rotation because driving became easier / Registrar mais rotação porque dirigir ficou mais fácil
+- C. Record the unchanged angle and omit the client report / Anotar o ângulo igual e omitir o relato do cliente
+- D. Record the client report and omit the measured angle / Anotar o relato e omitir o ângulo medido
 
 **Fundamento:** Subjective function and objective range answer different questions. Record both accurately. / Função relatada e amplitude medida respondem a perguntas diferentes. Registre ambas corretamente.
 
 **Outras alternativas:**
-- B: Improved function does not change the measured angle. / Melhora funcional não altera o ângulo medido.
-- C: The functional report is relevant data. / O relato funcional é dado relevante.
-- D: An estimate loses the measured finding. / Uma estimativa perde o achado medido.
+- B: Function improved, but the measured angle did not. / A função melhorou, mas o ângulo medido não.
+- C: The functional change is relevant even without a range change. / A mudança funcional importa mesmo sem mudança na amplitude.
+- D: Omitting the repeated measure hides that range stayed unchanged. / Omitir a medida repetida esconde que a amplitude não mudou.
 
 **Fonte:** [ABMP · formulário SOAP](https://www.abmp.com/img/members/client_treatment/soap_notes.pdf)
 
-### B26-067 · goal-selection · Superavançado
+### H26-067 · hard-goal-selection · Superavançado
 
-**EN:** The client wants to sit through a work shift with less neck discomfort. Which treatment goal is most useful?
+**EN:** A client wants to work at a desk longer before neck discomfort starts. Which goal can be checked at a later visit?
 
-**PT:** O cliente quer passar o turno de trabalho sentado com menos desconforto cervical. Qual meta de atendimento é mais útil?
+**PT:** O cliente quer trabalhar mais tempo à mesa antes de começar o desconforto cervical. Qual meta pode ser conferida numa visita posterior?
 
 - A. Track comfortable sitting time and symptoms across visits / Acompanhar tempo sentado com conforto e sintomas entre visitas **[correta no arquivo; embaralhada no app]**
-- B. Promise permanent elimination of all neck pain / Prometer eliminar para sempre toda dor cervical
-- C. Treat only the therapist’s preferred muscle / Tratar apenas o músculo preferido do profissional
-- D. Skip reassessment if the client enjoyed the session / Dispensar reavaliação se o cliente gostou da sessão
+- B. Track only passive neck rotation in degrees / Acompanhar apenas rotação cervical passiva em graus
+- C. Record whether the session felt relaxing / Anotar se a sessão pareceu relaxante
+- D. Track the number of treatment sessions without checking desk tolerance / Contar as sessões sem conferir a tolerância ao trabalho à mesa
 
 **Fundamento:** A goal tied to sitting time and symptoms can be checked at later visits. / Uma meta ligada ao tempo sentado e aos sintomas pode ser conferida nas próximas visitas.
 
 **Outras alternativas:**
-- B: A permanent cure cannot be promised. / Não se pode prometer cura permanente.
-- C: The goal should reflect the client’s functional concern. / A meta deve refletir a dificuldade funcional do cliente.
-- D: Enjoyment does not measure the stated goal. / Gostar da sessão não mede a meta proposta.
+- B: The client’s goal concerns time at the desk before discomfort. / A meta do cliente envolve tempo à mesa antes do desconforto.
+- C: Relaxation does not directly measure desk-work tolerance. / Relaxamento não mede diretamente a tolerância ao trabalho à mesa.
+- D: Session count does not measure progress toward the client’s functional goal. / Quantidade de sessões não mede avanço na meta funcional do cliente.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-068 · observed-lordosis-vs-diagnosis · Superavançado
+### H26-068 · hard-observed-lordosis-vs-diagnosis · Superavançado
 
-**EN:** A standing postural check shows an increased lumbar curve. Which note stays within what was observed?
+**EN:** A visual check suggests a larger lumbar curve in standing. No muscle testing was done. Which note reflects only the finding?
 
-**PT:** Na avaliação postural em pé, a curvatura lombar parece aumentada. Qual anotação fica dentro do que foi observado?
+**PT:** A observação em pé sugere uma curva lombar maior. Não houve teste muscular. Qual anotação descreve apenas o achado?
 
 - A. Increased lumbar lordosis observed; cause not established / Aumento da lordose lombar observado; causa não definida **[correta no arquivo; embaralhada no app]**
-- B. Iliopsoas spasm confirmed by posture alone / Espasmo do iliopsoas confirmado só pela postura
-- C. Scoliosis confirmed from the sagittal lumbar curve / Escoliose confirmada pela curva lombar sagital
-- D. Disk degeneration confirmed without examination / Degeneração discal confirmada sem exame
+- B. Document iliopsoas spasm from the visual curve / Registrar espasmo do iliopsoas com base na curva visual
+- C. Document a fixed structural deformity from one standing view / Registrar deformidade estrutural fixa após uma vista em pé
+- D. Document a measured lumbar angle without measuring it / Registrar um ângulo lombar sem tê-lo medido
 
 **Fundamento:** Describe the visible lumbar curve and keep the cause open for appropriate assessment. / Descreva a curva lombar observada e deixe a causa para avaliação adequada.
 
 **Outras alternativas:**
-- B: Posture alone cannot identify the muscle or cause. / A postura sozinha não identifica o músculo nem a causa.
-- C: Scoliosis describes a different spinal deviation. / Escoliose descreve outro desvio da coluna.
-- D: A visual posture check cannot establish disk pathology. / Observação postural não confirma patologia discal.
+- B: The visual finding does not identify a cause. / A observação visual não identifica a causa.
+- C: A single visual check cannot establish whether the curve is fixed. / Uma observação visual não demonstra que a curva é fixa.
+- D: The stem reports observation, not an angular measurement. / O enunciado relata observação, não medida angular.
 
 **Fonte:** [OpenStax · coluna vertebral](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column)
 
-### B26-069 · active-passive-gap · Superavançado
+### H26-069 · hard-active-passive-gap · Superavançado
 
-**EN:** A client actively lifts an arm to 90 degrees. Relaxed passive lifting reaches 140 degrees without pain. What should the therapist record?
+**EN:** A client lifts an arm to 90 degrees actively; relaxed passive motion reaches 140 degrees without pain. Which finding should be recorded?
 
-**PT:** O cliente eleva ativamente o braço a 90 graus. De modo passivo e sem dor, chega a 140 graus. O que registrar?
+**PT:** O cliente eleva o braço ativamente até 90 graus; passivamente, sem dor, chega a 140 graus. Qual achado deve entrar no registro?
 
 - A. Both ranges and the difference, without naming a tissue injury / As duas amplitudes e a diferença, sem nomear lesão de tecido **[correta no arquivo; embaralhada no app]**
-- B. A confirmed rotator-cuff tear / Ruptura confirmada do manguito rotador
-- C. Only the larger passive range / Apenas a maior amplitude passiva
-- D. Only the active range because passive movement is irrelevant / Apenas a ativa porque a passiva é irrelevante
+- B. Name a rotator-cuff tear from the difference alone / Afirmar ruptura do manguito apenas pela diferença
+- C. Record only the passive range because it is larger / Registrar só a amplitude passiva por ser maior
+- D. Record only the active range because the passive test was painless / Registrar só a amplitude ativa porque o teste passivo não doeu
 
 **Fundamento:** Active and passive range are distinct findings. The difference guides further assessment without establishing a diagnosis. / Amplitude ativa e passiva são achados diferentes. A diferença orienta avaliação sem definir diagnóstico.
 
 **Outras alternativas:**
-- B: The range difference alone cannot confirm a tear. / A diferença de amplitude sozinha não confirma ruptura.
-- C: The active limitation is relevant. / A limitação ativa é relevante.
-- D: Both observations inform the assessment. / As duas observações informam a avaliação.
+- B: Different active and passive ranges do not confirm a specific tissue injury. / A diferença entre amplitudes não confirma lesão de um tecido específico.
+- C: The active limit is part of the finding. / O limite ativo faz parte do achado.
+- D: The painless passive result supplies important contrast. / O resultado passivo sem dor oferece contraste importante.
 
 **Fonte:** [OpenStax · movimentos articulares](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements)
 
 ## Ética e limites
 
-### B26-070 · permission-after-explanation · Superavançado
+### H26-070 · hard-permission-after-explanation · Superavançado
 
-**EN:** A therapist explains the proposed touch, its purpose, and the client’s choices before the client agrees. What is this process called?
+**EN:** Before abdominal work, the therapist explains the purpose, contact area, and alternatives. The client agrees. Which process occurred?
 
-**PT:** O terapeuta explica o toque proposto, sua finalidade e as escolhas disponíveis antes de o cliente concordar. Como se chama esse processo?
+**PT:** Antes de trabalhar o abdome, o terapeuta explica finalidade, área de contato e alternativas. O cliente concorda. Qual processo ocorreu?
 
 - A. Informed consent / Consentimento informado **[correta no arquivo; embaralhada no app]**
 - B. Client autonomy / Autonomia do cliente
-- C. Dual relationship / Relação dupla
-- D. Transference / Transferência
+- C. A general intake interview / Uma entrevista inicial geral
+- D. A release of treatment records / Uma autorização para divulgar registros
 
-**Fundamento:** It requires understanding and voluntary permission. / Exige compreensão e autorização voluntária.
+**Fundamento:** Informed consent requires understanding and voluntary permission. / Exige compreensão e autorização voluntária.
 
 **Outras alternativas:**
-- B: It protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
-- C: It adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
-- D: It involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
+- B: Client autonomy protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
+- C: An intake gathers information; the stem also describes disclosure and agreement about touch. / A avaliação inicial coleta dados; o enunciado inclui explicação e concordância sobre o toque.
+- D: Record disclosure permission is separate from agreement to treatment. / Autorizar divulgação de registros é diferente de concordar com o atendimento.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-071 · right-to-refuse · Avançado
+### H26-071 · hard-right-to-refuse · Superavançado
 
-**EN:** Which principle protects a client’s choice to refuse work on the abdomen?
+**EN:** A client declines abdominal work after hearing the options. Which ethical principle protects that choice?
 
-**PT:** Qual princípio protege a escolha do cliente de recusar trabalho no abdome?
+**PT:** O cliente recusa trabalho no abdome após ouvir as opções. Qual princípio ético protege essa escolha?
 
 - A. Client autonomy / Autonomia do cliente **[correta no arquivo; embaralhada no app]**
 - B. Informed consent / Consentimento informado
-- C. Dual relationship / Relação dupla
-- D. Countertransference / Contratransferência
+- C. Scope of practice / Escopo profissional
+- D. Beneficence / Beneficência
 
-**Fundamento:** It protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
+**Fundamento:** Client autonomy protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
 
 **Outras alternativas:**
-- B: It requires understanding and voluntary permission. / Exige compreensão e autorização voluntária.
-- C: It adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
-- D: It involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
+- B: Informed consent requires understanding and voluntary permission. / Exige compreensão e autorização voluntária.
+- C: Scope limits what the therapist may do; autonomy protects the client’s choice. / O escopo limita a atuação do terapeuta; a autonomia protege a escolha do cliente.
+- D: Seeking benefit does not remove the client’s authority to refuse. / Buscar benefício não retira o direito do cliente de recusar.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-072 · projected-feelings · Superavançado
+### H26-072 · hard-projected-feelings · Superavançado
 
-**EN:** A client reacts to a therapist as if the therapist were a parent from an earlier relationship. Which term fits?
+**EN:** A client treats a new therapist as though the therapist were a parent from an earlier relationship. Which term fits?
 
-**PT:** O cliente reage ao terapeuta como se ele fosse um pai de relação anterior. Qual termo corresponde?
+**PT:** O cliente trata um terapeuta novo como se fosse um dos pais de uma relação anterior. Qual termo corresponde?
 
 - A. Transference / Transferência **[correta no arquivo; embaralhada no app]**
 - B. Countertransference / Contratransferência
 - C. Dual relationship / Relação dupla
-- D. Client autonomy / Autonomia do cliente
+- D. Projection by the therapist / Projeção do terapeuta
 
-**Fundamento:** It involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
+**Fundamento:** Transference involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
 
 **Outras alternativas:**
-- B: It involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
-- C: It adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
-- D: It protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
+- B: Countertransference involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
+- C: A dual relationship adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
+- D: The stem describes feelings the client brings into the relationship. / O enunciado descreve sentimentos que o cliente traz para a relação.
 
 **Fonte:** [ABMP · transferência e contratransferência](https://www.abmp.com/massage-and-bodywork-magazine/issues/novemberdecember-2018/transference-and-countertransference)
 
-### B26-073 · therapist-reaction · Superavançado
+### H26-073 · hard-therapist-reaction · Superavançado
 
-**EN:** A therapist’s unresolved feelings about a family member alter how the therapist treats a client. Which term fits?
+**EN:** A therapist notices that anger toward a family member changes the way the therapist speaks to a client. Which term names the therapist’s reaction?
 
-**PT:** Sentimentos não resolvidos do terapeuta sobre um familiar alteram o atendimento. Qual termo corresponde?
+**PT:** O terapeuta percebe que a raiva de um familiar muda sua fala com um cliente. Qual termo nomeia a reação do terapeuta?
 
 - A. Countertransference / Contratransferência **[correta no arquivo; embaralhada no app]**
 - B. Transference / Transferência
 - C. Dual relationship / Relação dupla
-- D. Client autonomy / Autonomia do cliente
+- D. A therapeutic boundary issue / Questão de limite terapêutico
 
-**Fundamento:** It involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
+**Fundamento:** Countertransference involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
 
 **Outras alternativas:**
-- B: It involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
-- C: It adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
-- D: It protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
+- B: Transference involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
+- C: A dual relationship adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
+- D: The stem asks for the term naming the therapist’s personal reaction. / O enunciado pede o termo para a reação pessoal do terapeuta.
 
 **Fonte:** [ABMP · transferência e contratransferência](https://www.abmp.com/massage-and-bodywork-magazine/issues/novemberdecember-2018/transference-and-countertransference)
 
-### B26-074 · two-roles · Superavançado
+### H26-074 · hard-two-roles · Superavançado
 
-**EN:** The therapist also rents an apartment from a current client. Which relationship issue is present?
+**EN:** A current client is also the therapist’s landlord. Which relationship issue exists before any lease disagreement occurs?
 
-**PT:** O terapeuta também aluga um apartamento de cliente atual. Qual questão de relacionamento existe?
+**PT:** Um cliente atual também aluga o imóvel ao terapeuta. Que questão de relacionamento já existe antes de qualquer disputa de aluguel?
 
 - A. Dual relationship / Relação dupla **[correta no arquivo; embaralhada no app]**
 - B. Transference / Transferência
 - C. Countertransference / Contratransferência
-- D. Client autonomy / Autonomia do cliente
+- D. A referral relationship / Relação de encaminhamento
 
-**Fundamento:** It adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
+**Fundamento:** A dual relationship adds another role to the therapeutic relationship. / Acrescenta outro papel à relação terapêutica.
 
 **Outras alternativas:**
-- B: It involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
-- C: It involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
-- D: It protects the client’s ability to choose and refuse. / Protege a capacidade do cliente de escolher e recusar.
+- B: Transference involves the client projecting feelings from another relationship onto the practitioner. / Envolve projeção, pelo cliente, de sentimentos de outra relação no profissional.
+- C: Countertransference involves the practitioner’s personal feelings affecting care. / Envolve sentimentos pessoais do profissional interferindo no atendimento.
+- D: The landlord and therapist roles both involve the same current client. / Os papéis de locador e terapeuta envolvem o mesmo cliente atual.
 
 **Fonte:** [ABMP · código de ética](https://www.abmp.com/abmp-s-code-of-ethics-for-massage-therapists)
 
-### B26-075 · gifts-and-special-treatment · Superavançado
+### H26-075 · hard-gifts-and-special-treatment · Superavançado
 
-**EN:** A client brings a costly gift each week and asks the therapist to skip the normal intake. What should guide the response?
+**EN:** A client offers a costly gift and requests an exception to the usual intake. Which response preserves the same clinical standard?
 
-**PT:** Um cliente traz presente caro toda semana e pede para pular a avaliação inicial. O que deve orientar a resposta?
+**PT:** Um cliente oferece presente caro e pede exceção à avaliação inicial. Qual resposta mantém o mesmo padrão de atendimento?
 
 - A. Keep the usual intake and discuss the gift boundary / Manter a avaliação habitual e conversar sobre o limite dos presentes **[correta no arquivo; embaralhada no app]**
-- B. Skip intake because the client gives gifts / Pular a avaliação porque o cliente dá presentes
-- C. Accept gifts in exchange for extra undocumented care / Aceitar presentes por atendimento extra sem registro
-- D. Diagnose transference from gift giving alone / Diagnosticar transferência só pelos presentes
+- B. Accept the gift and use the prior intake without checking changes / Aceitar o presente e usar a avaliação anterior sem conferir mudanças
+- C. Decline the gift but postpone the intake until after treatment / Recusar o presente e deixar a avaliação para depois da sessão
+- D. Record the gift and abbreviate intake only for this client / Registrar o presente e encurtar a avaliação só para esse cliente
 
-**Fundamento:** The practitioner keeps the same intake standard and addresses repeated costly gifts as a boundary concern. / O profissional mantém o padrão da avaliação e conversa sobre presentes caros recorrentes como questão de limite.
+**Fundamento:** Keep the usual intake and discuss the costly gift as a professional boundary issue. / Mantenha a avaliação habitual e converse sobre o presente caro como questão de limite profissional.
 
 **Outras alternativas:**
-- B: A gift does not remove safety and documentation duties. / Presente não elimina deveres de segurança e registro.
-- C: Undocumented favors compromise the professional boundary. / Favores sem registro comprometem o limite profissional.
-- D: The gifts alone do not establish projected feelings. / Os presentes sozinhos não demonstram projeção de sentimentos.
+- B: A gift does not remove the duty to update relevant intake information. / Presente não elimina o dever de atualizar dados relevantes da avaliação.
+- C: The professional boundary matters, but intake still comes before treatment. / O limite profissional importa, mas a avaliação ainda vem antes do atendimento.
+- D: Recording the gift does not justify a special clinical exception. / Registrar o presente não justifica exceção clínica para esse cliente.
 
 **Fonte:** [ABMP · código de ética](https://www.abmp.com/abmp-s-code-of-ethics-for-massage-therapists)
 
-### B26-076 · withdrawn-consent · Superavançado
+### H26-076 · hard-withdrawn-consent · Superavançado
 
-**EN:** Mid-session, a client says “stop touching my shoulder.” What should the practitioner do immediately?
+**EN:** A client consented to shoulder work at intake but now says “stop” when the therapist touches the shoulder. What happens first?
 
-**PT:** No meio da sessão, o cliente diz “pare de tocar meu ombro”. O que o profissional deve fazer na hora?
+**PT:** O cliente aceitou trabalho no ombro na avaliação inicial, mas agora diz “pare” quando o terapeuta toca a área. O que vem primeiro?
 
 - A. Remove the hands and ask how the client wants to proceed / Retirar as mãos e perguntar como o cliente quer prosseguir **[correta no arquivo; embaralhada no app]**
-- B. Finish the agreed sequence before stopping / Terminar a sequência combinada antes de parar
-- C. Explain that consent cannot change mid-session / Dizer que o consentimento não muda durante a sessão
-- D. Switch to deeper pressure without asking / Mudar para pressão maior sem perguntar
+- B. Finish the current shoulder stroke, then ask whether to stop / Terminar a manobra no ombro e então perguntar se deve parar
+- C. Move to another body area without checking the client’s wishes / Passar para outra área sem conferir a vontade do cliente
+- D. Explain the planned benefit before removing the hands / Explicar o benefício planejado antes de retirar as mãos
 
 **Fundamento:** Consent continues throughout care. Stop touch when the client withdraws it. / O consentimento vale durante todo o atendimento. Pare o toque quando o cliente o retira.
 
 **Outras alternativas:**
-- B: The client has withdrawn permission now. / O cliente retirou a permissão agora.
-- C: Consent remains revocable. / O consentimento pode ser retirado.
-- D: A new technique also requires permission. / Uma nova técnica também exige permissão.
+- B: The client withdrew consent during contact; the hands come off first. / O cliente retirou o consentimento durante o contato; primeiro se retiram as mãos.
+- C: The therapist must clarify how the client wants to proceed. / O terapeuta precisa conferir como o cliente quer seguir.
+- D: Explanation does not delay the client’s request to stop touch. / A explicação não adia o pedido para interromper o toque.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-077 · draping-request · Superavançado
+### H26-077 · hard-draping-request · Superavançado
 
-**EN:** A client agrees to leg work but asks that the abdomen remain covered. Which action respects the request?
+**EN:** A client consents to leg work and asks to keep the abdomen covered. Which draping choice follows those limits?
 
-**PT:** O cliente aceita trabalho nas pernas, mas pede que o abdome fique coberto. Qual ação respeita o pedido?
+**PT:** O cliente aceita trabalho nas pernas e pede que o abdome fique coberto. Qual escolha de cobertura respeita esses limites?
 
 - A. Keep the abdomen covered and confirm before changing draping / Manter o abdome coberto e confirmar antes de mudar a cobertura **[correta no arquivo; embaralhada no app]**
-- B. Uncover it because leg work was accepted / Descobrir porque o trabalho nas pernas foi aceito
-- C. Uncover briefly without telling the client / Descobrir por pouco tempo sem avisar
-- D. End the session without discussing options / Encerrar a sessão sem conversar sobre opções
+- B. Expose the lower abdomen to reach the upper thigh / Expor a parte baixa do abdome para alcançar a coxa
+- C. Allow brief abdominal exposure while repositioning the leg / Permitir breve exposição do abdome ao reposicionar a perna
+- D. Loosen the abdominal drape so the full leg can be reached / Afrouxar a cobertura do abdome para alcançar toda a perna
 
 **Fundamento:** The client defines the coverage boundary. Explain any needed change and obtain permission first. / O cliente define o limite da cobertura. Explique qualquer mudança necessária e peça permissão antes.
 
 **Outras alternativas:**
-- B: Permission for the legs does not include the abdomen. / Permissão para as pernas não inclui o abdome.
-- C: Duration does not replace permission. / Pouco tempo não substitui permissão.
-- D: A covered position may still allow the requested work. / A região coberta ainda pode permitir o trabalho pedido.
+- B: Consent to leg work does not authorize exposing the abdomen. / Aceitar trabalho nas pernas não autoriza expor o abdome.
+- C: The request to keep it covered remains in force. / O pedido de mantê-lo coberto continua valendo.
+- D: The therapist can work within the agreed coverage limits. / O terapeuta pode trabalhar respeitando os limites de cobertura combinados.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-078 · private-records · Superavançado
+### H26-078 · hard-private-records · Superavançado
 
-**EN:** A client’s partner asks for the treatment notes while the client is absent. What should the practitioner do?
+**EN:** A partner calls the clinic and requests a current client’s treatment notes. No release is on file. What should the practitioner do?
 
-**PT:** O companheiro do cliente pede as anotações do atendimento quando ele está ausente. O que o profissional deve fazer?
+**PT:** O parceiro telefona para a clínica e pede as anotações de um cliente atual. Não há autorização registrada. O que fazer?
 
 - A. Withhold the notes until the client authorizes the disclosure / Não entregar as anotações até o cliente autorizar a divulgação **[correta no arquivo; embaralhada no app]**
-- B. Share because partners usually know the history / Entregar porque companheiros costumam conhecer o histórico
-- C. Share only the diagnosis written in the notes / Entregar apenas o diagnóstico anotado
-- D. Post a summary in a group message / Publicar um resumo em mensagem de grupo
+- B. Share only the date of the appointment / Informar apenas a data da consulta
+- C. Share the note after confirming the caller is the partner / Entregar a anotação após confirmar que quem ligou é o parceiro
+- D. Summarize the note without using the client’s name / Resumir a anotação sem dizer o nome do cliente
 
 **Fundamento:** Client records require appropriate authorization before disclosure to a partner. / Prontuários exigem autorização adequada antes de divulgação ao companheiro.
 
 **Outras alternativas:**
-- B: Relationship status does not authorize access. / O vínculo afetivo não autoriza acesso.
-- C: That still discloses protected information. / Isso ainda divulga informação protegida.
-- D: A group message broadens disclosure. / Mensagem de grupo amplia a divulgação.
+- B: Even confirming treatment information requires the client’s permission here. / Até confirmar informações do atendimento exige autorização do cliente neste caso.
+- C: Relationship status is not authorization to disclose records. / Ser parceiro não equivale a autorização para divulgar registros.
+- D: The caller already identifies the client; removing the name does not protect the information. / Quem ligou já identificou o cliente; omitir o nome não protege os dados.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-079 · sexual-boundary · Superavançado
+### H26-079 · hard-sexual-boundary · Superavançado
 
-**EN:** A current client asks the therapist for a sexual relationship. What is the professional response?
+**EN:** A current client proposes a sexual relationship with the massage therapist. Which response keeps the professional boundary?
 
-**PT:** Um cliente atual propõe uma relação sexual ao terapeuta. Qual é a resposta profissional?
+**PT:** Um cliente atual propõe relação sexual ao massoterapeuta. Qual resposta mantém o limite profissional?
 
 - A. Decline and maintain the therapeutic boundary / Recusar e manter o limite terapêutico **[correta no arquivo; embaralhada no app]**
-- B. Agree if both adults sign a consent form / Aceitar se ambos assinarem consentimento
-- C. Agree after one more massage session / Aceitar após mais uma sessão
-- D. Keep the proposal secret and continue flirting / Esconder a proposta e continuar flertando
+- B. Ask for written consent before agreeing / Pedir consentimento escrito antes de aceitar
+- C. Finish today’s treatment and accept the proposal afterward / Terminar o atendimento de hoje e aceitar a proposta depois
+- D. Pause treatment while privately considering the proposal / Pausar o atendimento enquanto avalia a proposta em particular
 
 **Fundamento:** Sexual involvement with a current client violates professional boundaries. / Envolvimento sexual com cliente atual viola limites profissionais.
 
 **Outras alternativas:**
-- B: A form does not remove the professional boundary. / Um formulário não elimina o limite profissional.
-- C: Delaying one session does not resolve the current therapeutic relationship. / Adiar uma sessão não resolve a relação terapêutica atual.
-- D: Flirting maintains the boundary problem. / Flertar mantém o problema de limites.
+- B: A consent form does not make a sexual relationship with a current client professionally appropriate. / Um formulário não torna adequada uma relação sexual com cliente atual.
+- C: The person remains a current client after the session ends. / A pessoa continua sendo cliente atual depois da sessão.
+- D: The professional boundary needs a clear decline rather than an open negotiation. / O limite profissional pede recusa clara, não negociação em aberto.
 
 **Fonte:** [AMTA · código de ética](https://www.amtamassage.org/about/core-documents/)
 
-### B26-080 · landlord-client · Superavançado
+### H26-080 · hard-landlord-client · Superavançado
 
-**EN:** A client also owns the building the therapist rents and raises the rent during a session. Which step protects the therapeutic relationship?
+**EN:** The therapist’s landlord is also a current client and starts discussing a rent increase during treatment. Which response separates the roles?
 
-**PT:** Um cliente também é dono do imóvel alugado pelo terapeuta e fala de aumento do aluguel na sessão. Qual passo protege a relação terapêutica?
+**PT:** O locador do terapeuta também é cliente atual e começa a falar de aumento de aluguel durante a sessão. Qual resposta separa os papéis?
 
 - A. Name the two roles and move lease discussion outside treatment / Nomear os dois papéis e tratar do aluguel fora do atendimento **[correta no arquivo; embaralhada no app]**
-- B. Negotiate rent while continuing massage / Negociar aluguel durante a massagem
-- C. Change the treatment fee without discussion / Mudar o preço da sessão sem conversar
-- D. Pretend the lease issue has no effect / Fingir que o aluguel não interfere
+- B. Discuss the lease while continuing treatment at lighter pressure / Conversar sobre o aluguel e continuar a sessão com pressão mais leve
+- C. Move the session to another room and discuss rent there / Mudar a sessão de sala e discutir o aluguel ali
+- D. Lower the treatment fee to offset the rent increase / Reduzir o valor da sessão para compensar o aluguel
 
 **Fundamento:** A dual relationship calls for explicit boundaries and separate conversations for the two roles. / Relação dupla pede limites claros e conversas separadas para cada papel.
 
 **Outras alternativas:**
-- B: Mixing the two roles can affect care and consent. / Misturar os dois papéis pode afetar atendimento e consentimento.
-- C: A hidden fee change adds another conflict. / Mudança oculta de preço cria outro conflito.
-- D: The dual role merits a clear boundary. / O papel duplo pede limite claro.
+- B: Changing pressure does not separate the business discussion from care. / Mudar a pressão não separa a conversa de negócios do atendimento.
+- C: The lease discussion still enters the treatment time. / A conversa do aluguel continua dentro do atendimento.
+- D: Mixing fees with the lease deepens the role conflict. / Misturar honorários e aluguel amplia o conflito entre papéis.
 
 **Fonte:** [ABMP · código de ética](https://www.abmp.com/abmp-s-code-of-ethics-for-massage-therapists)
 
-### B26-081 · client-asks-diagnosis · Superavançado
+### H26-081 · hard-client-asks-diagnosis · Superavançado
 
-**EN:** A client asks the massage therapist to identify the cause of new arm numbness. Which reply stays within scope?
+**EN:** New numbness travels down a client’s arm. The client asks the therapist to name the cause. Which response stays within scope?
 
-**PT:** O cliente pede ao massoterapeuta que identifique a causa de dormência nova no braço. Qual resposta respeita o escopo?
+**PT:** Uma dormência recente desce pelo braço do cliente. Ele pede ao terapeuta que diga a causa. Qual resposta respeita o escopo profissional?
 
 - A. Describe the observation and recommend medical evaluation / Descrever o achado e recomendar avaliação médica **[correta no arquivo; embaralhada no app]**
-- B. Diagnose a pinched nerve from the symptom alone / Diagnosticar nervo comprimido só pelo sintoma
-- C. Prescribe a drug for nerve pain / Prescrever remédio para dor no nervo
-- D. Promise massage will cure the numbness / Prometer que a massagem curará a dormência
+- B. Name a likely compressed nerve and suggest a physician later / Apontar um nervo provavelmente comprimido e sugerir médico depois
+- C. Call it cervical radiculopathy and refer the client / Chamar de radiculopatia cervical e encaminhar o cliente
+- D. Treat the suspected nerve entrapment before recommending evaluation / Tratar o suposto pinçamento antes de recomendar avaliação
 
 **Fundamento:** Report what was observed, avoid diagnosis, and direct new numbness to a qualified clinician. / Relate o que observou, evite diagnosticar e encaminhe dormência nova a profissional habilitado.
 
 **Outras alternativas:**
-- B: The symptom alone does not establish a diagnosis. / O sintoma sozinho não define diagnóstico.
-- C: Prescribing medication exceeds massage scope. / Prescrever remédio excede o escopo da massagem.
-- D: The cause and response remain unknown. / A causa e a resposta continuam desconhecidas.
+- B: The symptom alone does not establish which nerve or cause is involved. / O sintoma isolado não define qual nervo ou causa está envolvida.
+- C: The referral is reasonable; the diagnosis is not supported by this observation. / O encaminhamento é razoável; o diagnóstico não decorre desse achado.
+- D: The cause has not been established and new numbness calls for evaluation. / A causa não foi estabelecida, e a dormência recente pede avaliação.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-082 · requested-pressure · Superavançado
+### H26-082 · hard-requested-pressure · Superavançado
 
-**EN:** A client asks for much deeper pressure over an area that has become tender. The therapist expects more pain. What should happen?
+**EN:** A tender area becomes more painful under pressure. The client asks for deeper work anyway. Which response fits informed, safe care?
 
-**PT:** O cliente pede pressão muito maior numa área que ficou sensível. O terapeuta prevê mais dor. O que fazer?
+**PT:** Uma área sensível dói mais com a pressão. O cliente pede trabalho mais profundo mesmo assim. Qual resposta cabe num atendimento informado e seguro?
 
 - A. Explain the concern and agree on a safer adjustment / Explicar a preocupação e combinar ajuste mais seguro **[correta no arquivo; embaralhada no app]**
-- B. Apply the requested pressure despite the concern / Aplicar a pressão pedida apesar da preocupação
-- C. Say nothing and keep the current plan / Não dizer nada e manter o plano
-- D. End the session without offering a choice / Encerrar sem oferecer opção
+- B. Use deeper pressure once the client repeats the request / Usar pressão mais profunda depois que o cliente repetir o pedido
+- C. Use lighter pressure without discussing the change / Usar pressão mais leve sem conversar sobre a mudança
+- D. Stop all care without discussing another comfortable option / Encerrar todo o atendimento sem conversar sobre outra opção confortável
 
 **Fundamento:** The therapist can explain safety concerns while the client chooses among safe options. / O terapeuta explica a preocupação de segurança e o cliente escolhe entre opções seguras.
 
 **Outras alternativas:**
-- B: A request does not require unsafe care. / O pedido não obriga a uma conduta insegura.
-- C: Silence prevents an informed adjustment. / O silêncio impede ajuste informado.
-- D: A safer option may meet the client’s goal. / Uma opção segura pode atender à meta do cliente.
+- B: A repeated request does not erase the therapist’s concern about increasing pain. / Repetir o pedido não elimina a preocupação com a dor crescente.
+- C: A safer adjustment still needs clear communication with the client. / Mesmo um ajuste mais seguro precisa de conversa clara com o cliente.
+- D: The client can help choose a safe modification before the whole session is ended. / O cliente pode ajudar a escolher ajuste seguro antes de encerrar toda a sessão.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-083 · confidential-conversation · Superavançado
+### H26-083 · hard-confidential-conversation · Superavançado
 
-**EN:** Two clients know one another. One asks how the other client’s session went. What should the therapist say?
+**EN:** One client asks how another client’s appointment went. No permission to share exists. Which answer protects confidentiality?
 
-**PT:** Dois clientes se conhecem. Um pergunta como foi a sessão do outro. O que o terapeuta deve dizer?
+**PT:** Um cliente pergunta como foi o atendimento de outro. Não há autorização para divulgar. Qual resposta protege a confidencialidade?
 
 - A. Decline to discuss the other client’s care / Recusar comentar o atendimento do outro cliente **[correta no arquivo; embaralhada no app]**
-- B. Share only whether the other client improved / Dizer apenas se o outro melhorou
-- C. Share details if both clients seem friendly / Contar detalhes se parecem amigos
-- D. Describe the other client without naming them / Descrever o outro sem citar o nome
+- B. Say only whether the other client improved / Dizer apenas se o outro cliente melhorou
+- C. Confirm the visit but withhold the treatment details / Confirmar a visita sem contar detalhes do tratamento
+- D. Describe the session without naming the other client / Descrever a sessão sem nomear o outro cliente
 
 **Fundamento:** Do not disclose another client’s treatment information without appropriate authorization. / Não divulgue informações do atendimento de outro cliente sem autorização adequada.
 
 **Outras alternativas:**
-- B: That still reveals treatment information. / Isso ainda revela informação de atendimento.
-- C: Friendship does not authorize disclosure. / Amizade não autoriza divulgação.
-- D: The context may still identify the person. / O contexto ainda pode identificar a pessoa.
+- B: That still reveals treatment information. / Isso ainda revela informação do atendimento.
+- C: Confirming someone’s visit also discloses private care information. / Confirmar a visita de alguém também divulga informação privada de atendimento.
+- D: The questioner already knows whom the discussion concerns. / Quem perguntou já sabe a quem a conversa se refere.
 
 **Fonte:** [AMTA · direitos na sessão](https://www.amtamassage.org/find-massage-therapist/what-to-expect-at-massage-session/)
 
-### B26-084 · false-credentials · Superavançado
+### H26-084 · hard-false-credentials · Superavançado
 
-**EN:** A therapist completed a weekend course and advertises a state license that has not been issued. What should change?
+**EN:** A therapist has finished training but the state has not issued a license. Which advertising claim is accurate today?
 
-**PT:** Um terapeuta fez curso de fim de semana e anuncia licença estadual que não recebeu. O que deve mudar?
+**PT:** O terapeuta concluiu a formação, mas o estado ainda não emitiu a licença. Qual afirmação publicitária é correta hoje?
 
-- A. Remove the license claim and describe only verified credentials / Retirar a alegação de licença e informar só credenciais comprovadas **[correta no arquivo; embaralhada no app]**
-- B. Keep the claim because the course was completed / Manter a alegação porque concluiu o curso
-- C. Use “pending” as if the license were active / Usar “pendente” como se a licença estivesse ativa
-- D. Ask clients to accept the risk in writing / Pedir que clientes aceitem o risco por escrito
+- A. Training completed; state license not yet issued / Formação concluída; licença estadual ainda não emitida **[correta no arquivo; embaralhada no app]**
+- B. Call the course certificate a temporary state license / Chamar o certificado do curso de licença estadual provisória
+- C. Advertise as licensed because the application was submitted / Anunciar licença porque o pedido foi enviado
+- D. Use the license title with a footnote saying approval is pending / Usar o título de licenciado com nota dizendo que a aprovação está pendente
 
-**Fundamento:** Professional advertising should state credentials accurately. State licensure requires the regulator’s approval. / A publicidade profissional deve informar credenciais corretas. Licença estadual exige aprovação do órgão regulador.
+**Fundamento:** Advertising may state completed training but must not claim a license the state has not issued. / A publicidade pode informar a formação concluída, sem alegar licença que o estado ainda não emitiu.
 
 **Outras alternativas:**
-- B: Training completion does not grant a license. / Concluir curso não concede licença.
-- C: A pending application does not permit an active-license claim. / Pedido pendente não autoriza alegar licença ativa.
-- D: Client consent does not create a license. / Consentimento do cliente não cria licença.
+- B: Completing training does not issue a state license. / Concluir a formação não emite licença estadual.
+- C: An application is not an issued credential. / Um pedido enviado não é uma credencial emitida.
+- D: A footnote does not make the active-license claim true. / Uma nota não torna verdadeira a afirmação de licença ativa.
 
 **Fonte:** [AMTA · código de ética](https://www.amtamassage.org/about/core-documents/)
 
-### B26-085 · personal-reaction · Superavançado
+### H26-085 · hard-personal-reaction · Superavançado
 
-**EN:** A therapist feels unusually angry when one client declines a suggested technique. Which next step addresses the therapist’s reaction?
+**EN:** A therapist feels angry after a client declines a suggested technique. Which step addresses the therapist’s own reaction?
 
-**PT:** O terapeuta sente raiva incomum quando um cliente recusa a técnica sugerida. Qual passo lida com a reação do profissional?
+**PT:** O terapeuta sente raiva após o cliente recusar uma técnica. Qual passo trata da reação do próprio terapeuta?
 
 - A. Respect the refusal and seek supervision about the personal reaction / Respeitar a recusa e buscar supervisão sobre a reação pessoal **[correta no arquivo; embaralhada no app]**
-- B. Tell the client the refusal caused the anger / Dizer ao cliente que a recusa provocou a raiva
-- C. Apply the technique to prove it works / Aplicar a técnica para provar que funciona
-- D. Label the client’s refusal as transference / Chamar a recusa de transferência
+- B. Ask the client to explain the therapist’s anger / Pedir ao cliente que explique a raiva do terapeuta
+- C. Ask for consent again before examining the personal reaction / Pedir consentimento de novo antes de examinar a reação pessoal
+- D. Document the refusal as client noncompliance / Registrar a recusa como falta de colaboração do cliente
 
 **Fundamento:** The therapist should protect consent and address possible countertransference outside the session. / O terapeuta deve proteger o consentimento e lidar com possível contratransferência fora da sessão.
 
 **Outras alternativas:**
-- B: It places the therapist’s emotional burden on the client. / Isso transfere ao cliente o peso emocional do terapeuta.
-- C: The client refused consent. / O cliente recusou consentimento.
-- D: A refusal alone does not show projection from an earlier relationship. / A recusa sozinha não mostra projeção de relação anterior.
+- B: The reaction belongs to the therapist to examine, not to the client to manage. / Cabe ao terapeuta examinar a própria reação; não ao cliente administrá-la.
+- C: Renewed consent does not address the therapist’s unresolved response. / Novo consentimento não resolve a reação pessoal do terapeuta.
+- D: The client may refuse; the therapist’s anger is the issue in the stem. / O cliente pode recusar; a raiva do terapeuta é a questão do enunciado.
 
 **Fonte:** [ABMP · transferência e contratransferência](https://www.abmp.com/massage-and-bodywork-magazine/issues/novemberdecember-2018/transference-and-countertransference)
 
 ## Efeitos e técnicas
 
-### B26-038 · broad-glide · Avançado
+### H26-038 · hard-broad-glide · Superavançado
 
-**EN:** Which stroke glides across a broad area while maintaining continuous hand contact?
+**EN:** The practitioner uses continuous, gliding contact to begin broad work over the back. Which stroke fits that hand movement?
 
-**PT:** Qual manobra desliza por uma área ampla com contato contínuo das mãos?
+**PT:** O profissional começa a trabalhar uma área ampla das costas com contato contínuo e deslizante. Qual manobra corresponde?
 
 - A. Effleurage / Deslizamento **[correta no arquivo; embaralhada no app]**
 - B. Petrissage / Amassamento
 - C. Friction / Fricção
 - D. Compression / Compressão
 
-**Fundamento:** It uses broad gliding contact. / Usa contato deslizante amplo.
+**Fundamento:** Effleurage uses broad gliding contact. / Usa contato deslizante amplo.
 
 **Outras alternativas:**
-- B: It lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
-- C: It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
-- D: It directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
+- B: Petrissage lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
+- C: Friction uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+- D: Compression directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-039 · lifting-kneading · Avançado
+### H26-039 · hard-lifting-kneading · Superavançado
 
-**EN:** Which stroke lifts and kneads soft tissue?
+**EN:** Hands lift and squeeze soft tissue in a repeated kneading pattern. Which stroke is being used?
 
-**PT:** Qual manobra eleva e amassa tecidos moles?
+**PT:** As mãos levantam e comprimem o tecido mole num padrão repetido de amassamento. Qual manobra é essa?
 
 - A. Petrissage / Amassamento **[correta no arquivo; embaralhada no app]**
 - B. Effleurage / Deslizamento
 - C. Friction / Fricção
 - D. Vibration / Vibração
 
-**Fundamento:** It lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
+**Fundamento:** Petrissage lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
 
 **Outras alternativas:**
-- B: It uses broad gliding contact. / Usa contato deslizante amplo.
-- C: It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
-- D: It uses fine oscillating movement. / Usa movimento oscilatório fino.
+- B: Effleurage uses broad gliding contact. / Usa contato deslizante amplo.
+- C: Friction uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+- D: Vibration uses fine oscillating movement. / Usa movimento oscilatório fino.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-040 · rhythmic-striking · Avançado
+### H26-040 · hard-rhythmic-striking · Superavançado
 
-**EN:** Which technique uses rhythmic striking contacts?
+**EN:** The hands leave and return to the tissue in quick, repeated percussive contacts. Which stroke fits?
 
-**PT:** Qual técnica usa contatos rítmicos de percussão?
+**PT:** As mãos se afastam e voltam ao tecido em contatos percussivos rápidos e repetidos. Qual manobra corresponde?
 
 - A. Tapotement / Percussão **[correta no arquivo; embaralhada no app]**
 - B. Vibration / Vibração
 - C. Compression / Compressão
 - D. Friction / Fricção
 
-**Fundamento:** It uses rhythmic striking movements. / Usa batidas rítmicas.
+**Fundamento:** Tapotement uses rhythmic striking movements. / Usa batidas rítmicas.
 
 **Outras alternativas:**
-- B: It uses fine oscillating movement. / Usa movimento oscilatório fino.
-- C: It directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
-- D: It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+- B: Vibration uses fine oscillating movement. / Usa movimento oscilatório fino.
+- C: Compression directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
+- D: Friction uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-041 · localized-rubbing · Superavançado
+### H26-041 · hard-localized-rubbing · Superavançado
 
-**EN:** A practitioner works over a small area with minimal glide between hand and skin. Which technique fits?
+**EN:** The fingers move a small patch of skin with the underlying tissue, using little surface glide. Which technique fits?
 
-**PT:** O profissional trabalha uma área pequena com pouco deslizamento entre mão e pele. Qual técnica corresponde?
+**PT:** Os dedos movem uma pequena área de pele junto com o tecido abaixo dela, quase sem deslizar na superfície. Qual técnica é essa?
 
 - A. Friction / Fricção **[correta no arquivo; embaralhada no app]**
 - B. Effleurage / Deslizamento
 - C. Petrissage / Amassamento
 - D. Tapotement / Percussão
 
-**Fundamento:** It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+**Fundamento:** Friction uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
 
 **Outras alternativas:**
-- B: It uses broad gliding contact. / Usa contato deslizante amplo.
-- C: It lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
-- D: It uses rhythmic striking movements. / Usa batidas rítmicas.
+- B: Effleurage uses broad gliding contact. / Usa contato deslizante amplo.
+- C: Petrissage lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
+- D: Tapotement uses rhythmic striking movements. / Usa batidas rítmicas.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-042 · fine-oscillation · Superavançado
+### H26-042 · hard-fine-oscillation · Superavançado
 
-**EN:** Which technique delivers fine oscillating movements without rhythmic striking?
+**EN:** Fine oscillations reach the tissue while the hand stays in contact; there is no striking. Which technique fits?
 
-**PT:** Qual técnica produz oscilações finas sem batidas rítmicas?
+**PT:** Oscilações finas atingem o tecido enquanto a mão mantém contato; não há golpes. Qual técnica corresponde?
 
 - A. Vibration / Vibração **[correta no arquivo; embaralhada no app]**
 - B. Tapotement / Percussão
 - C. Friction / Fricção
 - D. Compression / Compressão
 
-**Fundamento:** It uses fine oscillating movement. / Usa movimento oscilatório fino.
+**Fundamento:** Vibration uses fine oscillating movement. / Usa movimento oscilatório fino.
 
 **Outras alternativas:**
-- B: It uses rhythmic striking movements. / Usa batidas rítmicas.
-- C: It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
-- D: It directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
+- B: Tapotement uses rhythmic striking movements. / Usa batidas rítmicas.
+- C: Friction uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+- D: Compression directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-043 · stationary-pressure · Avançado
+### H26-043 · hard-stationary-pressure · Superavançado
 
-**EN:** Pressure enters the tissue while the hand stays in place. Which technique fits?
+**EN:** The hand presses into a fixed point, holds, and releases without lifting or kneading tissue. Which technique fits?
 
-**PT:** A pressão entra no tecido enquanto a mão permanece no lugar. Qual técnica corresponde?
+**PT:** A mão pressiona um ponto fixo, sustenta e solta sem levantar nem amassar o tecido. Qual técnica corresponde?
 
 - A. Compression / Compressão **[correta no arquivo; embaralhada no app]**
 - B. Effleurage / Deslizamento
 - C. Petrissage / Amassamento
 - D. Friction / Fricção
 
-**Fundamento:** It directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
+**Fundamento:** Compression directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
 
 **Outras alternativas:**
-- B: It uses broad gliding contact. / Usa contato deslizante amplo.
-- C: It lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
-- D: It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+- B: Effleurage uses broad gliding contact. / Usa contato deslizante amplo.
+- C: Petrissage lifts and kneads soft tissue. / Eleva e amassa tecidos moles.
+- D: Friction uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-044 · heat-vessel-response · Superavançado
+### H26-044 · hard-heat-vessel-response · Superavançado
 
-**EN:** Which application tends to increase superficial local blood flow through vasodilation?
+**EN:** A warm pack increases skin temperature in an area with normal sensation. Which early vascular response is expected there?
 
-**PT:** Qual aplicação tende a aumentar o fluxo sanguíneo superficial local por vasodilatação?
+**PT:** Uma compressa morna eleva a temperatura da pele numa área com sensibilidade normal. Qual resposta vascular inicial se espera ali?
 
-- A. Superficial heat / Calor superficial **[correta no arquivo; embaralhada no app]**
-- B. Local cold / Frio local
-- C. Compression / Compressão
-- D. Friction / Fricção
+- A. Early superficial vasodilation / Vasodilatação superficial inicial **[correta no arquivo; embaralhada no app]**
+- B. Early superficial vasoconstriction / Vasoconstrição superficial inicial
+- C. No vascular change until deep muscle warms / Nenhuma mudança vascular até o músculo profundo aquecer
+- D. Reduced skin perfusion throughout heating / Redução da perfusão da pele durante todo o aquecimento
 
-**Fundamento:** It tends to increase local blood flow through vasodilation. / Tende a aumentar fluxo local por vasodilatação.
+**Fundamento:** Local heat generally dilates superficial blood vessels in skin with normal sensation. / O calor local tende a dilatar vasos superficiais na pele com sensibilidade normal.
 
 **Outras alternativas:**
-- B: It tends to reduce local blood flow through vasoconstriction. / Tende a reduzir fluxo local por vasoconstrição.
-- C: It directs pressure into tissue without broad glide. / Direciona pressão ao tecido sem deslizamento amplo.
-- D: It uses localized rubbing with little glide. / Usa movimento localizado com pouco deslizamento.
+- B: That is the usual early response to local cold. / Essa costuma ser a resposta inicial ao frio local.
+- C: The skin can respond before deeper tissue warms. / A pele pode responder antes de o tecido profundo aquecer.
+- D: Superficial heat tends to raise, not reduce, local skin flow. / O calor superficial tende a aumentar, não reduzir, o fluxo local na pele.
 
 **Fonte:** [NCBI Bookshelf · efeitos de calor e frio](https://www.ncbi.nlm.nih.gov/books/NBK52308/)
 
-### B26-045 · cold-vessel-response · Superavançado
+### H26-045 · hard-cold-vessel-response · Superavançado
 
-**EN:** Which application tends to constrict superficial blood vessels initially?
+**EN:** A cold pack first cools intact skin for a brief period. Which early vascular response is expected there?
 
-**PT:** Qual aplicação tende inicialmente a contrair vasos sanguíneos superficiais?
+**PT:** Uma compressa fria resfria pele íntegra por pouco tempo. Qual resposta vascular inicial se espera ali?
 
-- A. Local cold / Frio local **[correta no arquivo; embaralhada no app]**
-- B. Superficial heat / Calor superficial
-- C. Vibration / Vibração
-- D. Effleurage / Deslizamento
+- A. Early superficial vasoconstriction / Vasoconstrição superficial inicial **[correta no arquivo; embaralhada no app]**
+- B. Early superficial vasodilation / Vasodilatação superficial inicial
+- C. Immediate sustained increase in skin blood flow / Aumento imediato e contínuo do fluxo na pele
+- D. No vessel response until the pack is removed / Nenhuma resposta dos vasos até retirar a compressa
 
-**Fundamento:** It tends to reduce local blood flow through vasoconstriction. / Tende a reduzir fluxo local por vasoconstrição.
+**Fundamento:** Brief local cooling initially narrows superficial blood vessels. / O resfriamento local breve contrai inicialmente os vasos superficiais.
 
 **Outras alternativas:**
-- B: It tends to increase local blood flow through vasodilation. / Tende a aumentar fluxo local por vasodilatação.
-- C: It uses fine oscillating movement. / Usa movimento oscilatório fino.
-- D: It uses broad gliding contact. / Usa contato deslizante amplo.
+- B: Initial cooling usually constricts rather than dilates superficial vessels. / O frio inicial costuma contrair, não dilatar, os vasos superficiais.
+- C: That does not describe the initial response to a brief cold application. / Isso não descreve a resposta inicial a uma aplicação breve de frio.
+- D: Cutaneous vessels respond while the cold is being applied. / Os vasos da pele respondem durante a aplicação do frio.
 
 **Fonte:** [NCBI Bookshelf · efeitos de calor e frio](https://www.ncbi.nlm.nih.gov/books/NBK52308/)
 
-### B26-046 · involuntary-effect · Superavançado
+### H26-046 · hard-involuntary-effect · Superavançado
 
-**EN:** An involuntary response to sensory input is classified as which type of effect?
+**EN:** Sensory input during massage triggers a response the client does not initiate voluntarily. Which effect category fits?
 
-**PT:** Uma resposta involuntária à informação sensorial recebe qual classificação?
+**PT:** Um estímulo sensorial durante a massagem provoca resposta que o cliente não inicia voluntariamente. Qual categoria de efeito corresponde?
 
 - A. Reflexive effect / Efeito reflexo **[correta no arquivo; embaralhada no app]**
 - B. Mechanical effect / Efeito mecânico
 - C. Sensory effect / Efeito sensorial
 
-**Fundamento:** It describes an involuntary response mediated by neural pathways. / Descreve resposta involuntária mediada por vias nervosas.
+**Fundamento:** The reflexive effect describes an involuntary response mediated by neural pathways. / Descreve resposta involuntária mediada por vias nervosas.
 
 **Outras alternativas:**
-- B: It results directly from physical force on tissue. / Resulta diretamente de força física sobre o tecido.
-- C: It concerns perception of touch, pressure, or temperature. / Diz respeito à percepção de toque, pressão ou temperatura.
+- B: The mechanical effect results directly from physical force on tissue. / Resulta diretamente de força física sobre o tecido.
+- C: The sensory effect concerns perception of touch, pressure, or temperature. / Diz respeito à percepção de toque, pressão ou temperatura.
 
 **Fonte:** [OpenStax · receptores sensoriais](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)
 
-### B26-047 · physical-displacement · Superavançado
+### H26-047 · hard-physical-displacement · Superavançado
 
-**EN:** A technique directly displaces soft tissue under the hand. Which effect is described?
+**EN:** A hand shifts superficial tissue directly across a deeper layer. Which effect comes from that physical displacement?
 
-**PT:** Uma técnica desloca diretamente tecido mole sob a mão. Qual efeito está descrito?
+**PT:** A mão desloca diretamente um tecido superficial sobre uma camada mais profunda. Qual efeito decorre desse movimento físico?
 
 - A. Mechanical effect / Efeito mecânico **[correta no arquivo; embaralhada no app]**
 - B. Reflexive effect / Efeito reflexo
 - C. Sensory effect / Efeito sensorial
 
-**Fundamento:** It results directly from physical force on tissue. / Resulta diretamente de força física sobre o tecido.
+**Fundamento:** The mechanical effect results directly from physical force on tissue. / Resulta diretamente de força física sobre o tecido.
 
 **Outras alternativas:**
-- B: It describes an involuntary response mediated by neural pathways. / Descreve resposta involuntária mediada por vias nervosas.
-- C: It concerns perception of touch, pressure, or temperature. / Diz respeito à percepção de toque, pressão ou temperatura.
+- B: The reflexive effect describes an involuntary response mediated by neural pathways. / Descreve resposta involuntária mediada por vias nervosas.
+- C: The sensory effect concerns perception of touch, pressure, or temperature. / Diz respeito à percepção de toque, pressão ou temperatura.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-048 · perceived-touch · Avançado
+### H26-048 · hard-perceived-touch · Superavançado
 
-**EN:** The client identifies the location of a light touch. Which effect is being described?
+**EN:** A client tells the practitioner exactly where a light brush touched the forearm. Which effect category describes that report?
 
-**PT:** O cliente identifica onde sentiu um toque leve. Qual efeito está descrito?
+**PT:** O cliente indica exatamente onde uma escova leve tocou o antebraço. Qual categoria de efeito descreve esse relato?
 
 - A. Sensory effect / Efeito sensorial **[correta no arquivo; embaralhada no app]**
 - B. Mechanical effect / Efeito mecânico
 - C. Reflexive effect / Efeito reflexo
 
-**Fundamento:** It concerns perception of touch, pressure, or temperature. / Diz respeito à percepção de toque, pressão ou temperatura.
+**Fundamento:** The sensory effect concerns perception of touch, pressure, or temperature. / Diz respeito à percepção de toque, pressão ou temperatura.
 
 **Outras alternativas:**
-- B: It results directly from physical force on tissue. / Resulta diretamente de força física sobre o tecido.
-- C: It describes an involuntary response mediated by neural pathways. / Descreve resposta involuntária mediada por vias nervosas.
+- B: The mechanical effect results directly from physical force on tissue. / Resulta diretamente de força física sobre o tecido.
+- C: The reflexive effect describes an involuntary response mediated by neural pathways. / Descreve resposta involuntária mediada por vias nervosas.
 
 **Fonte:** [OpenStax · receptores sensoriais](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)
 
-### B26-049 · reported-calm-vs-pulse · Superavançado
+### H26-049 · hard-reported-calm-vs-pulse · Superavançado
 
-**EN:** After massage, a client says she feels calmer. Her measured pulse is unchanged. Which conclusion fits both findings?
+**EN:** The client reports feeling calmer after massage. A pulse check shows the same value as before. Which note keeps both observations separate?
 
-**PT:** Após a massagem, a cliente diz que se sente mais calma. O pulso medido não mudou. Qual conclusão respeita os dois achados?
+**PT:** O cliente relata mais calma após a massagem. A medida do pulso repete o valor anterior. Qual anotação mantém os dois achados separados?
 
-- A. She reported feeling calmer; no pulse change was measured / Ela relatou mais calma; não houve mudança medida no pulso **[correta no arquivo; embaralhada no app]**
-- B. Her pulse proves parasympathetic activity increased / O pulso prova aumento da atividade parassimpática
-- C. She cannot feel calmer if pulse remains unchanged / Ela não pode sentir mais calma se o pulso não mudou
-- D. Massage eliminated her stress response permanently / A massagem eliminou para sempre a resposta ao estresse
+- A. Record the reported calm and the unchanged pulse separately / Registrar separadamente a calma relatada e o pulso sem mudança **[correta no arquivo; embaralhada no app]**
+- B. Record a lower pulse because the client feels calmer / Anotar pulso menor porque o cliente se sente mais calmo
+- C. Treat the unchanged pulse as proof that the client did not relax / Tratar o pulso igual como prova de que o cliente não relaxou
+- D. Record increased parasympathetic activity from the report alone / Registrar aumento da atividade parassimpática apenas pelo relato
 
-**Fundamento:** The client report supports a subjective change. The pulse measurement supports only that no pulse change was detected. / O relato sustenta mudança subjetiva. A medida mostra apenas que não se detectou mudança do pulso.
+**Fundamento:** The report supports a subjective change; the measured pulse remained the same. / O relato sustenta uma mudança subjetiva; o pulso medido permaneceu igual.
 
 **Outras alternativas:**
-- B: The measured pulse did not change, and a single pulse value cannot establish autonomic activity. / O pulso medido não mudou, e um valor isolado não define atividade autonômica.
-- C: A subjective feeling can change without a pulse change. / Uma sensação pode mudar sem mudança do pulso.
-- D: Neither observation establishes a permanent effect. / Nenhum achado demonstra efeito permanente.
+- B: The measured pulse stayed the same. / O pulso medido permaneceu igual.
+- C: A pulse reading does not negate the client’s reported experience. / Uma medida de pulso não anula a experiência relatada pelo cliente.
+- D: A subjective report does not measure a specific autonomic change. / O relato subjetivo não mede uma mudança autonômica específica.
 
 **Fonte:** [NCCIH · evidências e segurança da massagem](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know)
 
-### B26-050 · tendon-adjacent-technique · Superavançado
+### H26-050 · hard-tendon-adjacent-technique · Superavançado
 
-**EN:** A practitioner wants a small, controlled movement over a specific tendon rather than broad gliding. Which technique is most precise?
+**EN:** A practitioner needs focused work over a small tendon while limiting broad skin glide. Which stroke best matches that aim?
 
-**PT:** O profissional quer movimento pequeno e controlado sobre um tendão específico, em vez de deslizamento amplo. Qual técnica é mais precisa?
+**PT:** O profissional precisa trabalhar uma pequena área sobre um tendão sem amplo deslizamento da pele. Qual manobra corresponde melhor?
 
 - A. Localized friction / Fricção localizada **[correta no arquivo; embaralhada no app]**
 - B. Broad effleurage / Deslizamento amplo
@@ -918,149 +918,149 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 **Fundamento:** Friction permits a small rubbing movement at the selected site. Adjust pressure to comfort and clinical context. / A fricção permite movimento pequeno no local escolhido. Ajuste a pressão ao conforto e ao contexto clínico.
 
 **Outras alternativas:**
-- B: It covers a larger area. / Cobre área maior.
-- C: It lifts tissue rather than making a small targeted rub. / Eleva tecido em vez de fazer movimento pequeno e localizado.
+- B: The broad effleurage covers a larger area. / Cobre área maior.
+- C: The general petrissage lifts tissue rather than making a small targeted rub. / Eleva tecido em vez de fazer movimento pequeno e localizado.
 - D: Striking does not provide controlled local rubbing. / As batidas não produzem fricção local controlada.
 
 **Fonte:** [AMTA · técnicas básicas](https://www.amtamassage.org/publications/massage-therapy-journal/basics-of-massage-therapy/)
 
-### B26-051 · toxin-claim · Superavançado
+### H26-051 · hard-toxin-claim · Superavançado
 
-**EN:** After a deep session, a client is sore and asks if the soreness proves toxins were released. Which reply is accurate?
+**EN:** A client is sore after strong pressure and asks whether that proves toxins left the tissue. Which reply stays within the evidence?
 
-**PT:** Após uma sessão profunda, o cliente sente dor muscular e pergunta se isso prova liberação de toxinas. Qual resposta é correta?
+**PT:** Após pressão forte, o cliente fica dolorido e pergunta se isso prova que toxinas saíram do tecido. Qual resposta respeita as evidências?
 
 - A. Soreness can follow pressure; it does not establish toxin release / Dor pode seguir a pressão; isso não prova liberação de toxinas **[correta no arquivo; embaralhada no app]**
-- B. Soreness confirms toxins left the muscle / A dor confirma que toxinas saíram do músculo
-- C. More pressure is needed to clear remaining toxins / Mais pressão é necessária para eliminar toxinas restantes
-- D. The client must stop drinking water / O cliente deve parar de beber água
+- B. Soreness confirms that metabolic waste left the muscle / A dor confirma que resíduos metabólicos saíram do músculo
+- C. The amount of soreness measures the amount of toxin released / A intensidade da dor mede a quantidade de toxina liberada
+- D. Hydration after massage verifies that toxins were released / Hidratação após massagem comprova liberação de toxinas
 
 **Fundamento:** Post-session soreness does not identify a toxin mechanism. Reassess pressure and symptoms before another session. / Dor após a sessão não demonstra mecanismo de toxinas. Reavalie pressão e sintomas antes de outra sessão.
 
 **Outras alternativas:**
-- B: Soreness is not a measure of toxin elimination. / Dor não mede eliminação de toxinas.
-- C: More pressure may aggravate soreness. / Mais pressão pode agravar a dor.
-- D: Water restriction does not follow from this symptom. / O sintoma não justifica restringir água.
+- B: Soreness does not measure the removal of any substance. / Dor não mede a retirada de nenhuma substância.
+- C: Pain intensity cannot quantify an unspecified toxin. / A intensidade da dor não quantifica uma toxina não identificada.
+- D: Drinking water does not verify that massage released toxins. / Beber água não comprova que a massagem liberou toxinas.
 
 **Fonte:** [NCCIH · evidências e segurança da massagem](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know)
 
-### B26-052 · structural-claim-vs-symptom · Superavançado
+### H26-052 · hard-structural-claim-vs-symptom · Superavançado
 
-**EN:** A client with scoliosis asks whether one massage will straighten the spine. Which statement stays within supported benefit claims?
+**EN:** A client with scoliosis feels less discomfort after one session. Which conclusion can the therapist support?
 
-**PT:** Um cliente com escoliose pergunta se uma massagem vai endireitar a coluna. Qual afirmação respeita os benefícios sustentados?
+**PT:** Um cliente com escoliose sente menos desconforto depois de uma sessão. Qual conclusão o terapeuta pode sustentar?
 
-- A. Massage may improve comfort, but it cannot be claimed to straighten the spine / A massagem pode melhorar o conforto, mas não se pode afirmar que endireita a coluna **[correta no arquivo; embaralhada no app]**
-- B. One session realigns the vertebrae permanently / Uma sessão realinha as vértebras para sempre
-- C. Pain relief proves the spinal curve has decreased / Alívio da dor prova que a curvatura diminuiu
-- D. The therapist can diagnose a corrected curve by touch / O terapeuta pode diagnosticar a correção pelo toque
+- A. Record less discomfort without inferring a change in spinal curvature / Registrar menos desconforto sem inferir mudança na curvatura **[correta no arquivo; embaralhada no app]**
+- B. Less discomfort shows that the spinal curve decreased / Menos desconforto mostra que a curva diminuiu
+- C. A softer back proves the vertebrae realigned / Costas mais soltas provam que as vértebras se realinharam
+- D. Pain relief confirms that structural scoliosis resolved / Alívio da dor confirma resolução da escoliose estrutural
 
-**Fundamento:** Comfort and pain may change after massage. Structural scoliosis requires separate evaluation; no correction can be inferred from one session. / Conforto e dor podem mudar após massagem. A escoliose estrutural exige avaliação própria; uma sessão não comprova correção.
+**Fundamento:** The client reported a symptom change; no spinal measurement establishes structural change. / O cliente relatou mudança de sintoma; nenhuma medida da coluna demonstra mudança estrutural.
 
 **Outras alternativas:**
-- B: Massage evidence does not support permanent structural correction. / As evidências sobre massagem não sustentam correção estrutural permanente.
-- C: A symptom change does not measure spinal curvature. / Mudança de sintoma não mede a curvatura da coluna.
-- D: Palpation alone cannot establish correction of scoliosis. / Palpação sozinha não demonstra correção da escoliose.
+- B: Symptom change does not measure spinal curvature. / Mudança de sintoma não mede a curva da coluna.
+- C: Palpated tissue change does not establish vertebral alignment. / Mudança percebida no tecido não estabelece alinhamento vertebral.
+- D: Pain relief alone cannot establish a structural correction. / Alívio da dor sozinho não demonstra correção estrutural.
 
 **Fonte:** [NCCIH · evidências e segurança da massagem](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know)
 
 ## Prática profissional
 
-### B26-086 · soil-removal · Avançado
+### H26-086 · hard-soil-removal · Superavançado
 
-**EN:** A reusable table surface has visible oil residue. Which step removes the soil before disinfection?
+**EN:** A table has visible oil on its surface after a session. Which process must remove that residue before disinfectant is applied?
 
-**PT:** A superfície reutilizável da maca tem resíduo visível de óleo. Qual etapa remove a sujeira antes da desinfecção?
+**PT:** A superfície da maca tem óleo visível após a sessão. Qual processo remove o resíduo antes do desinfetante?
 
 - A. Cleaning / Limpeza **[correta no arquivo; embaralhada no app]**
 - B. Disinfection / Desinfecção
 - C. Sterilization / Esterilização
 
-**Fundamento:** It removes soil before further surface processing. / Remove sujeira antes de outras etapas na superfície.
+**Fundamento:** Cleaning removes soil before further surface processing. / Remove sujeira antes de outras etapas na superfície.
 
 **Outras alternativas:**
-- B: It destroys many pathogens on inanimate surfaces. / Elimina muitos patógenos em superfícies inanimadas.
-- C: It eliminates all forms of microbial life, including spores. / Elimina todas as formas de vida microbiana, inclusive esporos.
+- B: Disinfection destroys many pathogens on inanimate surfaces. / Elimina muitos patógenos em superfícies inanimadas.
+- C: Sterilization eliminates all forms of microbial life, including spores. / Elimina todas as formas de vida microbiana, inclusive esporos.
 
 **Fonte:** [CDC · limpeza, desinfecção e esterilização](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html)
 
-### B26-087 · surface-pathogens · Avançado
+### H26-087 · hard-surface-pathogens · Superavançado
 
-**EN:** After cleaning, which process targets many pathogens on a nonliving table surface?
+**EN:** The table is visibly clean but may still carry pathogens. Which process is intended for that nonliving surface?
 
-**PT:** Após limpar, qual processo elimina muitos patógenos da superfície inanimada de uma maca?
+**PT:** A maca está visualmente limpa, mas ainda pode ter patógenos. Qual processo se destina a essa superfície inanimada?
 
 - A. Disinfection / Desinfecção **[correta no arquivo; embaralhada no app]**
 - B. Cleaning / Limpeza
 - C. Sterilization / Esterilização
 
-**Fundamento:** It destroys many pathogens on inanimate surfaces. / Elimina muitos patógenos em superfícies inanimadas.
+**Fundamento:** Disinfection destroys many pathogens on inanimate surfaces. / Elimina muitos patógenos em superfícies inanimadas.
 
 **Outras alternativas:**
-- B: It removes soil before further surface processing. / Remove sujeira antes de outras etapas na superfície.
-- C: It eliminates all forms of microbial life, including spores. / Elimina todas as formas de vida microbiana, inclusive esporos.
+- B: Cleaning removes soil before further surface processing. / Remove sujeira antes de outras etapas na superfície.
+- C: Sterilization eliminates all forms of microbial life, including spores. / Elimina todas as formas de vida microbiana, inclusive esporos.
 
 **Fonte:** [CDC · limpeza, desinfecção e esterilização](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html)
 
-### B26-088 · spore-elimination · Superavançado
+### H26-088 · hard-spore-elimination · Superavançado
 
-**EN:** Which process is defined by eliminating all forms of microbial life, including spores?
+**EN:** A procedure must eliminate microbial spores as well as bacteria and viruses. Which level of processing meets that definition?
 
-**PT:** Qual processo elimina todas as formas de vida microbiana, inclusive esporos?
+**PT:** Um processo precisa eliminar esporos microbianos, além de bactérias e vírus. Qual nível atende a essa definição?
 
 - A. Sterilization / Esterilização **[correta no arquivo; embaralhada no app]**
 - B. Disinfection / Desinfecção
 - C. Cleaning / Limpeza
 
-**Fundamento:** It eliminates all forms of microbial life, including spores. / Elimina todas as formas de vida microbiana, inclusive esporos.
+**Fundamento:** Sterilization eliminates all forms of microbial life, including spores. / Elimina todas as formas de vida microbiana, inclusive esporos.
 
 **Outras alternativas:**
-- B: It destroys many pathogens on inanimate surfaces. / Elimina muitos patógenos em superfícies inanimadas.
-- C: It removes soil before further surface processing. / Remove sujeira antes de outras etapas na superfície.
+- B: Disinfection destroys many pathogens on inanimate surfaces. / Elimina muitos patógenos em superfícies inanimadas.
+- C: Cleaning removes soil before further surface processing. / Remove sujeira antes de outras etapas na superfície.
 
 **Fonte:** [CDC · limpeza, desinfecção e esterilização](https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/introduction-methods-definition-of-terms.html)
 
-### B26-089 · plan-first-written-last · Superavançado
+### H26-089 · hard-plan-first-written-last · Superavançado
 
-**EN:** Which section usually appears first in a business plan but is drafted after the other sections?
+**EN:** A business plan opens with a summary of work described in later sections. Which section is often written after those sections?
 
-**PT:** Qual seção costuma aparecer primeiro num plano de negócios, mas é redigida após as demais?
+**PT:** Um plano de negócios abre com um resumo do trabalho detalhado nas seções seguintes. Qual seção costuma ser escrita depois delas?
 
 - A. Executive summary / Resumo executivo **[correta no arquivo; embaralhada no app]**
 - B. Market analysis / Análise de mercado
 - C. Operations plan / Plano operacional
 
-**Fundamento:** It opens a business plan but is often written after the other sections. / Abre o plano de negócios, mas costuma ser escrito após as outras seções.
+**Fundamento:** The executive summary opens a business plan but is often written after the other sections. / Abre o plano de negócios, mas costuma ser escrito após as outras seções.
 
 **Outras alternativas:**
-- B: It examines customers and competitors. / Examina clientes e concorrentes.
-- C: It describes how the business runs. / Descreve como a empresa funciona.
+- B: The market analysis examines customers and competitors. / Examina clientes e concorrentes.
+- C: The operations plan describes how the business runs. / Descreve como a empresa funciona.
 
 **Fonte:** [SCORE · resumo executivo](https://www.score.org/articles/developing-a-strategy-business-plan/)
 
-### B26-090 · two-owners-simple-structure · Superavançado
+### H26-090 · hard-two-owners-simple-structure · Superavançado
 
-**EN:** Two practitioners will co-own a practice. Which listed structure allows two owners with the simplest formation?
+**EN:** Two therapists plan to own a practice together and are choosing only among the structures listed. Which structure accepts both owners with the least formal setup?
 
-**PT:** Dois profissionais serão proprietários de um consultório. Qual estrutura da lista permite dois donos com formação mais simples?
+**PT:** Dois terapeutas vão dividir a propriedade de um consultório e escolhem apenas entre as estruturas listadas. Qual aceita ambos com a constituição mais simples?
 
 - A. General partnership / Sociedade geral **[correta no arquivo; embaralhada no app]**
 - B. Sole proprietorship / Empresa individual
 - C. Corporation / Corporação
 
-**Fundamento:** It is a simple business structure for two or more owners. / É uma estrutura simples para dois ou mais proprietários.
+**Fundamento:** A general partnership is a simple business structure for two or more owners. / É uma estrutura simples para dois ou mais proprietários.
 
 **Outras alternativas:**
-- B: It has one owner. / Tem um proprietário.
-- C: It requires a separate corporate structure. / Exige estrutura empresarial separada.
+- B: The sole proprietorship has one owner. / Tem um proprietário.
+- C: The corporation requires a separate corporate structure. / Exige estrutura empresarial separada.
 
 **Fonte:** [SBA · estrutura de empresa](https://www.sba.gov/business-guide/launch-your-business/choose-business-structure)
 
-### B26-091 · hipaa-expansion · Superavançado
+### H26-091 · hard-hipaa-expansion · Superavançado
 
-**EN:** What does HIPAA stand for in U.S. health information law?
+**EN:** A form expands the initials HIPAA. Which full name matches the federal U.S. act?
 
-**PT:** O que significa HIPAA na legislação americana de informações de saúde?
+**PT:** Um formulário expande a sigla HIPAA. Qual nome completo corresponde à lei federal dos EUA?
 
 - A. Health Insurance Portability and Accountability Act / Lei de Portabilidade e Responsabilidade de Seguros de Saúde **[correta no arquivo; embaralhada no app]**
 - B. Health Information Portability and Accountability Act / Lei de Portabilidade e Responsabilidade da Informação em Saúde
@@ -1076,131 +1076,131 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [HHS · HIPAA](https://www.hhs.gov/hipaa/for-professionals/privacy/index.html)
 
-### B26-092 · gloves-and-phone · Superavançado
+### H26-092 · hard-gloves-and-phone · Superavançado
 
-**EN:** After handling soiled linen with gloves, the practitioner touches a phone. What must happen before preparing the next client?
+**EN:** A therapist removes gloves used for soiled linen, then notices the phone was handled with those gloves. What should happen before the next client?
 
-**PT:** Após manusear roupa suja com luvas, o profissional toca no celular. O que fazer antes de preparar o próximo cliente?
+**PT:** O terapeuta tira luvas usadas com roupa suja e percebe que tocou no celular com elas. O que fazer antes do próximo cliente?
 
 - A. Remove gloves, clean hands, and address the contaminated phone / Retirar as luvas, higienizar as mãos e limpar o celular contaminado **[correta no arquivo; embaralhada no app]**
-- B. Keep the same gloves because they look clean / Manter as mesmas luvas porque parecem limpas
-- C. Spray the gloves and skip hand hygiene / Borrifar produto nas luvas e dispensar higiene das mãos
-- D. Ignore the phone because only linen is soiled / Ignorar o celular porque só a roupa está suja
+- B. Wash hands but leave the phone for later cleaning / Lavar as mãos e deixar o celular para limpar depois
+- C. Clean the phone but replace gloves without hand hygiene / Limpar o celular, trocar as luvas e dispensar higiene das mãos
+- D. Put clean gloves over the used pair before touching supplies / Calçar luvas limpas por cima das usadas antes de tocar materiais
 
 **Fundamento:** Used gloves can transfer contamination. Remove them, clean hands, and handle the phone before clean setup. / Luvas usadas podem transferir contaminação. Retire-as, higienize as mãos e cuide do celular antes do preparo limpo.
 
 **Outras alternativas:**
-- B: Appearance does not establish that gloves are clean. / A aparência não comprova que as luvas estão limpas.
-- C: Disinfectant on gloves does not replace hand hygiene. / Produto nas luvas não substitui higiene das mãos.
-- D: The phone was touched with used gloves. / O celular foi tocado com luvas usadas.
+- B: The phone was contaminated and could recontaminate clean hands. / O celular foi contaminado e pode contaminar novamente as mãos limpas.
+- C: Glove removal requires hand hygiene before the next client. / Depois de tirar as luvas, é preciso higienizar as mãos antes do próximo cliente.
+- D: Layering gloves does not clean the hands or the phone. / Sobrepor luvas não limpa as mãos nem o celular.
 
 **Fonte:** [CDC · higiene das mãos](https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html)
 
-### B26-093 · disinfectant-contact-time · Superavançado
+### H26-093 · hard-disinfectant-contact-time · Superavançado
 
-**EN:** A cleaned table is sprayed with disinfectant. The label requires five minutes of wet contact. What should the practitioner do?
+**EN:** The disinfectant label calls for five minutes of wet contact on a cleaned table. Which action follows the label?
 
-**PT:** Uma maca limpa recebe desinfetante. O rótulo exige cinco minutos de contato úmido. O que fazer?
+**PT:** O rótulo do desinfetante pede cinco minutos de contato úmido na maca limpa. Qual ação segue o rótulo?
 
 - A. Keep the surface wet for the labeled time before reuse / Manter a superfície úmida pelo tempo do rótulo antes de reutilizar **[correta no arquivo; embaralhada no app]**
-- B. Wipe it dry immediately after spraying / Secar a maca logo após borrifar
-- C. Double the concentration to shorten the wait / Dobrar a concentração para reduzir a espera
-- D. Cover the wet product with a clean sheet and begin / Cobrir o produto úmido com lençol e começar
+- B. Wipe the product after two minutes and cover the table / Secar o produto após dois minutos e cobrir a maca
+- C. Let it dry after one minute, then wait four more minutes / Deixar secar após um minuto e esperar mais quatro
+- D. Use extra product concentration to shorten contact / Aumentar a concentração do produto para encurtar o contato
 
 **Fundamento:** Follow the product label for wet contact time and safe reuse of the surface. / Siga o rótulo quanto ao tempo de contato úmido e à reutilização segura da superfície.
 
 **Outras alternativas:**
-- B: Immediate drying cuts the required contact time. / Secar logo reduz o tempo de contato exigido.
-- C: Changing dilution does not replace label directions. / Mudar a diluição não substitui as instruções do rótulo.
-- D: The product still needs its full contact time. / O produto ainda precisa do tempo total de contato.
+- B: Two minutes falls short of the labeled wet contact time. / Dois minutos não cumprem o tempo úmido indicado no rótulo.
+- C: Total waiting time does not replace five minutes of wet contact. / Tempo total de espera não substitui cinco minutos de contato úmido.
+- D: Concentration changes do not authorize ignoring the label time. / Mudar a concentração não autoriza ignorar o tempo do rótulo.
 
 **Fonte:** [CDC · limpar e desinfetar instalações](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html)
 
-### B26-094 · used-linens · Superavançado
+### H26-094 · hard-used-linens · Superavançado
 
-**EN:** After a session, used linens are removed from the table. Where should they go before the next client?
+**EN:** Used linens leave the table after a session. Which temporary storage keeps them separate from clean supplies?
 
-**PT:** Após a sessão, as roupas usadas saem da maca. Onde devem ficar antes do próximo cliente?
+**PT:** Roupas usadas saem da maca após a sessão. Qual armazenamento temporário as separa dos materiais limpos?
 
 - A. In a designated container for used laundry / Em recipiente destinado à roupa usada **[correta no arquivo; embaralhada no app]**
-- B. On the clean-linen shelf until wash day / Na prateleira de roupa limpa até o dia da lavagem
-- C. On the table under the next clean sheet / Na maca sob o próximo lençol limpo
-- D. In the practitioner’s personal bag / Na bolsa pessoal do profissional
+- B. Place them in a closed bag on the clean-linen shelf / Pô-las em saco fechado na prateleira das roupas limpas
+- C. Fold them on the table until the next client leaves / Dobrá-las na maca até o próximo cliente sair
+- D. Put them in an open basket beside clean towels / Colocá-las em cesto aberto ao lado das toalhas limpas
 
 **Fundamento:** Separate used linens from clean supplies and place them in the designated laundry container. / Separe roupas usadas dos materiais limpos e coloque-as no recipiente destinado à lavagem.
 
 **Outras alternativas:**
-- B: It contaminates the clean-linen area. / Isso contamina a área de roupas limpas.
-- C: A new sheet does not make used linen clean. / Lençol novo não torna roupa usada limpa.
-- D: Personal items should stay apart from used laundry. / Objetos pessoais devem ficar separados da roupa usada.
+- B: The shelf is reserved for clean supplies, even if used linen is bagged. / A prateleira é dos materiais limpos, mesmo com roupa usada ensacada.
+- C: Used linen needs removal before the next setup. / Roupa usada deve sair antes de preparar o próximo atendimento.
+- D: The storage setup does not separate used items from clean supplies. / Esse armazenamento não separa o usado dos materiais limpos.
 
 **Fonte:** [CDC · limpar e desinfetar instalações](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html)
 
-### B26-095 · chart-correction · Superavançado
+### H26-095 · hard-chart-correction · Superavançado
 
-**EN:** The therapist verifies that yesterday’s note lists the wrong side of treatment. How should the record be corrected?
+**EN:** The therapist confirms that yesterday’s note named the left leg although the right leg was treated. Which correction keeps the record traceable?
 
-**PT:** O terapeuta confirma que a anotação de ontem indica o lado errado do atendimento. Como corrigir o registro?
+**PT:** O terapeuta confirma que a anotação de ontem diz perna esquerda, embora tenha tratado a direita. Qual correção mantém o registro rastreável?
 
 - A. Add a dated correction that preserves the original entry / Acrescentar correção datada preservando a anotação original **[correta no arquivo; embaralhada no app]**
-- B. Erase the original entry without a trace / Apagar a anotação original sem deixar registro
-- C. Change the date to make it look contemporaneous / Mudar a data para parecer feita na hora
-- D. Ignore a confirmed laterality error / Ignorar um erro confirmado de lado
+- B. Overwrite the side in yesterday’s entry without a change mark / Trocar o lado na anotação de ontem sem marca de alteração
+- C. Strike through the old side without dating or signing / Riscar o lado anterior sem data nem identificação
+- D. Add an undated note beside the original entry / Acrescentar observação sem data ao lado da anotação
 
 **Fundamento:** Correct factual errors with a dated, traceable addendum. Keep the original record intact. / Corrija erro factual com adendo datado e rastreável. Preserve o registro original.
 
 **Outras alternativas:**
-- B: The chart would lose its audit trail. / O prontuário perderia o histórico da correção.
-- C: Backdating falsifies the record. / Retroagir a data falsifica o registro.
-- D: Wrong-side documentation can mislead future care. / Registro do lado errado pode prejudicar atendimentos futuros.
+- B: The original entry and correction must remain traceable. / A anotação original e a correção precisam continuar rastreáveis.
+- C: A correction needs date and authorship. / A correção precisa de data e autoria.
+- D: An undated note does not show when the correction was made. / Observação sem data não mostra quando ocorreu a correção.
 
 **Fonte:** [CMS · correção de prontuários](https://www.cms.gov/files/document/r10365pi.pdf#page=54)
 
-### B26-096 · business-owners · Superavançado
+### H26-096 · hard-practitioner-body-mechanics · Superavançado
 
-**EN:** A therapist opens a practice alone and has no co-owner. Which structure fits that ownership description?
+**EN:** A therapist’s wrist bends sharply during sustained pressure. Which body-mechanics change can preserve pressure while reducing wrist load?
 
-**PT:** Uma terapeuta abre consultório sozinha e não tem sócios. Qual estrutura corresponde a essa propriedade?
+**PT:** O punho do terapeuta dobra muito durante pressão sustentada. Qual ajuste de mecânica corporal pode manter a pressão e reduzir a carga no punho?
 
-- A. Sole proprietorship / Empresa individual **[correta no arquivo; embaralhada no app]**
-- B. General partnership / Sociedade geral
-- C. Joint venture with a partner / Empreendimento conjunto com sócio
-- D. Two-member corporation / Corporação com dois membros
+- A. Stack wrist, elbow, and shoulder while driving force from the legs / Alinhar punho, cotovelo e ombro e gerar força com as pernas **[correta no arquivo; embaralhada no app]**
+- B. Stagger the feet but keep the wrist sharply bent / Desencontrar os pés, mas manter o punho muito dobrado
+- C. Straighten the wrist while generating force only with the forearm / Endireitar o punho e gerar força só com o antebraço
+- D. Use both hands while keeping both wrists bent / Usar as duas mãos e manter os dois punhos dobrados
 
-**Fundamento:** One owner fits a sole proprietorship. Legal and tax details require jurisdiction-specific review. / Um único dono corresponde à empresa individual. Detalhes jurídicos e tributários dependem da jurisdição.
+**Fundamento:** Stacked joints and leg-driven weight transfer reduce isolated wrist effort. / Articulações alinhadas e transferência de peso pelas pernas reduzem o esforço isolado do punho.
 
 **Outras alternativas:**
-- B: A partnership has at least two owners. / Sociedade tem pelo menos dois proprietários.
-- C: The question specifies no co-owner. / O enunciado informa que não há sócio.
-- D: It adds a second owner not in the scenario. / Acrescenta outro dono ausente no cenário.
+- B: The stance improves the base but leaves the wrist-load problem. / A base melhora, mas a carga no punho continua.
+- C: Wrist alignment helps; driving force solely from the arm misses the larger muscles. / Alinhar o punho ajuda, mas fazer força só com o braço deixa de usar músculos maiores.
+- D: More contact can help, but both wrists remain poorly aligned. / Mais contato pode ajudar, mas os dois punhos seguem mal alinhados.
 
-**Fonte:** [SBA · estrutura de empresa](https://www.sba.gov/business-guide/launch-your-business/choose-business-structure)
+**Fonte:** [AMTA · mecânica corporal](https://my.amtamassage.org/uploads/cms/documents/ipp_body_mechanics_resource_guidelines_for_effective_body_mechanics_3.01.17.pdf)
 
-### B26-097 · paid-positive-review · Superavançado
+### H26-097 · hard-paid-positive-review · Superavançado
 
-**EN:** A client offers a five-star review in exchange for a discount. Which response avoids a rating tied to payment?
+**EN:** A clinic offers a discount only if a client posts a five-star review. Which choice avoids paying for a favorable rating?
 
-**PT:** Um cliente oferece avaliação de cinco estrelas em troca de desconto. Qual resposta evita vincular nota a pagamento?
+**PT:** A clínica oferece desconto apenas se o cliente publicar avaliação de cinco estrelas. Qual escolha evita pagar por uma nota favorável?
 
 - A. Decline the deal that requires a favorable rating / Recusar o acordo que exige avaliação favorável **[correta no arquivo; embaralhada no app]**
-- B. Accept if the discount is disclosed / Aceitar se o desconto for divulgado
-- C. Give the discount only after the review appears / Dar desconto só depois que a avaliação aparecer
-- D. Ask the client to omit the discount / Pedir que o cliente omita o desconto
+- B. Give the discount if the client discloses the deal in the review / Dar o desconto se o cliente revelar o acordo na avaliação
+- C. Offer the discount only after the five-star review appears / Oferecer o desconto só depois que a avaliação de cinco estrelas aparecer
+- D. Ask for five stars in private and record the discount as a referral credit / Pedir cinco estrelas em particular e registrar o desconto como crédito de indicação
 
 **Fundamento:** Do not condition an incentive on a specific positive review sentiment. / Não condicione incentivo a uma avaliação favorável específica.
 
 **Outras alternativas:**
-- B: Disclosure does not permit conditioning an incentive on a positive rating. / Divulgação não permite condicionar incentivo à nota positiva.
-- C: The condition remains tied to the rating. / A condição continua ligada à nota.
-- D: Omission hides the incentive as well. / A omissão também esconde o incentivo.
+- B: Disclosure does not remove the five-star condition. / Divulgar o acordo não elimina a exigência de cinco estrelas.
+- C: The incentive remains tied to a favorable rating. / O incentivo continua condicionado à nota favorável.
+- D: Renaming the discount does not change its condition. / Mudar o nome do desconto não altera a condição imposta.
 
 **Fonte:** [FTC · avaliações e depoimentos](https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers)
 
-### B26-098 · market-section · Superavançado
+### H26-098 · hard-market-section · Superavançado
 
-**EN:** A business plan compares nearby clinics, pricing, and likely clients. Which section should hold that work?
+**EN:** A plan studies nearby practices, their prices, and the clients likely to use this clinic. Which section develops that comparison?
 
-**PT:** Um plano compara clínicas próximas, preços e clientes prováveis. Qual seção deve conter essa análise?
+**PT:** Um plano estuda consultórios próximos, preços e clientes prováveis da clínica. Qual seção desenvolve essa comparação?
 
 - A. Market analysis / Análise de mercado **[correta no arquivo; embaralhada no app]**
 - B. Executive summary / Resumo executivo
@@ -1210,37 +1210,37 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 **Fundamento:** Customer and competitor research belongs in market analysis. / Pesquisa sobre clientes e concorrentes pertence à análise de mercado.
 
 **Outras alternativas:**
-- B: It summarizes the overall plan rather than housing detailed competitor research. / Resume o plano geral em vez de trazer a pesquisa detalhada dos concorrentes.
-- C: It describes delivery and daily running of the business. / Descreve atendimento e rotina da empresa.
-- D: It records individual client care, not business research. / Registra atendimento individual, não pesquisa de mercado.
+- B: The executive summary summarizes the overall plan rather than housing detailed competitor research. / Resume o plano geral em vez de trazer a pesquisa detalhada dos concorrentes.
+- C: The operations plan describes delivery and daily running of the business. / Descreve atendimento e rotina da empresa.
+- D: The treatment note records individual client care, not business research. / Registra atendimento individual, não pesquisa de mercado.
 
 **Fonte:** [SBA · plano de negócios](https://legacy.sba.gov/business-guide/plan-your-business/write-your-business-plan)
 
-### B26-099 · stable-bolster · Superavançado
+### H26-099 · hard-stable-bolster · Superavançado
 
-**EN:** Before positioning a client, the practitioner finds that a bolster slips across the table cover. What should happen?
+**EN:** Before a client lies down, a bolster slides over the table cover. Which step addresses the equipment risk?
 
-**PT:** Antes de posicionar o cliente, o profissional percebe que o apoio desliza sobre a cobertura da maca. O que fazer?
+**PT:** Antes de o cliente deitar, o apoio desliza sobre a cobertura da maca. Qual passo resolve o risco do equipamento?
 
 - A. Secure or replace the support before the client gets on the table / Firmar ou trocar o apoio antes de o cliente subir na maca **[correta no arquivo; embaralhada no app]**
-- B. Ask the client to hold it still throughout the session / Pedir ao cliente que segure o apoio durante toda a sessão
-- C. Place it under the client and hope weight prevents movement / Colocar sob o cliente e esperar que o peso impeça o deslizamento
-- D. Remove all support even if the position is painful / Retirar todo apoio mesmo que a posição doa
+- B. Ask the client to hold the bolster while getting on the table / Pedir ao cliente que segure o apoio ao deitar na maca
+- C. Warn the client that the bolster may move, then use it / Avisar que o apoio pode mover e usá-lo mesmo assim
+- D. Place the bolster after the client lies down without testing its grip / Colocar o apoio depois que o cliente deitar, sem testar se escorrega
 
 **Fundamento:** Check equipment stability before positioning the client. / Confira a estabilidade do equipamento antes de posicionar o cliente.
 
 **Outras alternativas:**
-- B: The support remains unstable. / O apoio continua instável.
-- C: Unverified stability risks a fall or awkward position. / Estabilidade não verificada cria risco de queda ou posição ruim.
-- D: A safe replacement may preserve comfort. / Outro apoio seguro pode preservar o conforto.
+- B: The support must be stable without relying on the client to restrain it. / O apoio precisa ficar estável sem depender de o cliente segurá-lo.
+- C: A warning does not fix the unstable support. / O aviso não corrige o apoio instável.
+- D: Moving the timing leaves the slip risk unresolved. / Mudar o momento não resolve o risco de escorregar.
 
 **Fonte:** [CDC · limpar e desinfetar instalações](https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html)
 
-### B26-100 · employee-wage-form · Superavançado
+### H26-100 · hard-employee-wage-form · Superavançado
 
-**EN:** A massage clinic pays wages to a therapist it employs. Which U.S. tax form reports those employee wages?
+**EN:** A clinic pays a massage therapist as an employee. Which U.S. form reports those wages to the employee and tax authorities?
 
-**PT:** Uma clínica paga salário a uma massoterapeuta contratada como empregada. Qual formulário dos EUA informa esses salários?
+**PT:** Uma clínica paga a uma massoterapeuta como empregada. Qual formulário dos EUA informa esses salários à empregada e ao fisco?
 
 - A. Form W-2 / Formulário W-2 **[correta no arquivo; embaralhada no app]**
 - B. Form 1099-NEC / Formulário 1099-NEC
@@ -1250,335 +1250,335 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 **Fundamento:** Employers report wages paid to employees on Form W-2. / Empregadores informam salários pagos a empregados no formulário W-2.
 
 **Outras alternativas:**
-- B: It reports qualifying nonemployee compensation. / Informa remuneração qualificada de prestador que não é empregado.
-- C: It provides a taxpayer identification number to a payer. / Fornece identificação fiscal ao pagador.
-- D: It is an individual income tax return, not the employer wage statement. / É declaração individual de imposto, não informe salarial do empregador.
+- B: Form 1099-NEC reports qualifying nonemployee compensation. / Informa remuneração qualificada de prestador que não é empregado.
+- C: Form W-9 provides a taxpayer identification number to a payer. / Fornece identificação fiscal ao pagador.
+- D: Form 1040 is an individual income tax return, not the employer wage statement. / É declaração individual de imposto, não informe salarial do empregador.
 
 **Fonte:** [IRS · formulário W-2](https://www.irs.gov/instructions/iw2w3)
 
 ## Patologia e precauções
 
-### B26-024 · varicella-reactivation · Superavançado
+### H26-024 · hard-varicella-reactivation · Superavançado
 
-**EN:** A unilateral painful vesicular eruption follows reactivation of varicella-zoster virus. Which condition fits?
+**EN:** Pain and grouped blisters follow one dermatome after latent varicella-zoster virus reactivates. Which condition fits?
 
-**PT:** Uma erupção dolorosa unilateral com vesículas decorre da reativação do vírus varicela-zóster. Qual condição corresponde?
+**PT:** Dor e vesículas agrupadas seguem um dermátomo após reativação do vírus varicela-zóster. Qual condição corresponde?
 
 - A. Shingles / Herpes-zóster **[correta no arquivo; embaralhada no app]**
-- B. Psoriasis / Psoríase
-- C. Cellulitis / Celulite infecciosa
+- B. Herpes simplex reactivation / Reativação do herpes simples
+- C. Contact dermatitis / Dermatite de contato
 - D. Impetigo / Impetigo
 
-**Fundamento:** It results from reactivation of varicella-zoster virus. / Resulta da reativação do vírus varicela-zóster.
+**Fundamento:** Shingles results from reactivation of varicella-zoster virus. / Resulta da reativação do vírus varicela-zóster.
 
 **Outras alternativas:**
-- B: It is a chronic inflammatory skin disease, not viral reactivation. / É uma doença inflamatória crônica da pele.
-- C: It is a bacterial infection of deeper skin tissue. / É infecção bacteriana de tecidos mais profundos da pele.
-- D: It is a superficial bacterial skin infection. / É infecção bacteriana superficial da pele.
+- B: The stem identifies the reactivated virus as varicella-zoster. / O enunciado identifica o vírus reativado como varicela-zóster.
+- C: A contact reaction does not arise from latent varicella-zoster virus. / Reação de contato não decorre de varicela-zóster latente.
+- D: This superficial bacterial infection does not represent viral reactivation along a dermatome. / Essa infecção bacteriana superficial não é reativação viral em um dermátomo.
 
 **Fonte:** [CDC · herpes-zóster](https://www.cdc.gov/shingles/about/index.html)
 
-### B26-025 · autoimmune-myelin · Superavançado
+### H26-025 · hard-autoimmune-myelin · Superavançado
 
-**EN:** Which condition is immune mediated and damages central nervous system myelin?
+**EN:** An autoimmune disorder damages myelin in the brain and spinal cord, not peripheral nerves alone. Which disorder is it?
 
-**PT:** Qual condição é imunomediada e danifica a mielina do sistema nervoso central?
+**PT:** Uma doença autoimune lesa a mielina no cérebro e na medula, não apenas nervos periféricos. Qual é?
 
 - A. Multiple sclerosis / Esclerose múltipla **[correta no arquivo; embaralhada no app]**
-- B. Rheumatoid arthritis / Artrite reumatoide
-- C. Osteoarthritis / Osteoartrite
-- D. Gout / Gota
+- B. Guillain-Barré syndrome / Síndrome de Guillain-Barré
+- C. Amyotrophic lateral sclerosis / Esclerose lateral amiotrófica
+- D. Peripheral neuropathy / Neuropatia periférica
 
-**Fundamento:** It is an immune-mediated disease of central nervous system myelin. / É doença imunomediada da mielina no sistema nervoso central.
+**Fundamento:** Multiple sclerosis is an immune-mediated disease of central nervous system myelin. / É doença imunomediada da mielina no sistema nervoso central.
 
 **Outras alternativas:**
-- B: It is inflammatory autoimmune arthritis involving synovium. / É artrite autoimune inflamatória que envolve a sinóvia.
-- C: It involves degeneration of joint structures and cartilage. / Envolve degeneração das estruturas articulares e da cartilagem.
-- D: It involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
+- B: The guillain-Barré syndrome primarily affects peripheral nerves, not central nervous system myelin. / Atinge principalmente nervos periféricos, não a mielina do sistema nervoso central.
+- C: The amyotrophic lateral sclerosis damages motor neurons rather than being the described immune-mediated demyelinating disorder. / Atinge neurônios motores, em vez de corresponder à desmielinização autoimune descrita.
+- D: The stem locates the damage in the brain and spinal cord. / O enunciado localiza a lesão no cérebro e na medula.
 
 **Fonte:** [MedlinePlus · esclerose múltipla](https://medlineplus.gov/multiplesclerosis.html)
 
-### B26-026 · inflamed-synovium · Superavançado
+### H26-026 · hard-inflamed-synovium · Superavançado
 
-**EN:** Persistent inflammatory synovitis in multiple joints most closely fits which condition?
+**EN:** Symmetric swelling persists in several small joints with inflammatory synovitis. Which diagnosis best fits this pattern?
 
-**PT:** Sinovite inflamatória persistente em várias articulações corresponde mais a qual condição?
+**PT:** Inchaço simétrico persiste em várias pequenas articulações com sinovite inflamatória. Qual diagnóstico combina melhor com esse padrão?
 
 - A. Rheumatoid arthritis / Artrite reumatoide **[correta no arquivo; embaralhada no app]**
 - B. Osteoarthritis / Osteoartrite
 - C. Gout / Gota
-- D. Multiple sclerosis / Esclerose múltipla
+- D. Reactive arthritis / Artrite reativa
 
-**Fundamento:** It is inflammatory autoimmune arthritis involving synovium. / É artrite autoimune inflamatória que envolve a sinóvia.
+**Fundamento:** Rheumatoid arthritis is inflammatory autoimmune arthritis involving synovium. / É artrite autoimune inflamatória que envolve a sinóvia.
 
 **Outras alternativas:**
-- B: It involves degeneration of joint structures and cartilage. / Envolve degeneração das estruturas articulares e da cartilagem.
-- C: It involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
-- D: It is an immune-mediated disease of central nervous system myelin. / É doença imunomediada da mielina no sistema nervoso central.
+- B: Osteoarthritis involves degeneration of joint structures and cartilage. / Envolve degeneração das estruturas articulares e da cartilagem.
+- C: Gout involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
+- D: The reactive arthritis more often follows an infection and presents an asymmetric pattern. / Costuma surgir após infecção e apresentar padrão assimétrico.
 
 **Fonte:** [NIAMS · artrite reumatoide](https://www.niams.nih.gov/health-topics/rheumatoid-arthritis)
 
-### B26-027 · degenerative-joint · Avançado
+### H26-027 · hard-degenerative-joint · Superavançado
 
-**EN:** Which condition features degeneration of joint cartilage and related structures?
+**EN:** A joint shows cartilage loss and remodeling without primary autoimmune synovitis. Which condition is most consistent?
 
-**PT:** Qual condição envolve degeneração da cartilagem e de outras estruturas articulares?
+**PT:** Uma articulação apresenta perda de cartilagem e remodelação sem sinovite autoimune primária. Qual condição é mais compatível?
 
 - A. Osteoarthritis / Osteoartrite **[correta no arquivo; embaralhada no app]**
 - B. Rheumatoid arthritis / Artrite reumatoide
 - C. Gout / Gota
 - D. Multiple sclerosis / Esclerose múltipla
 
-**Fundamento:** It involves degeneration of joint structures and cartilage. / Envolve degeneração das estruturas articulares e da cartilagem.
+**Fundamento:** Osteoarthritis involves degeneration of joint structures and cartilage. / Envolve degeneração das estruturas articulares e da cartilagem.
 
 **Outras alternativas:**
-- B: It is inflammatory autoimmune arthritis involving synovium. / É artrite autoimune inflamatória que envolve a sinóvia.
-- C: It involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
-- D: It is an immune-mediated disease of central nervous system myelin. / É doença imunomediada da mielina no sistema nervoso central.
+- B: Rheumatoid arthritis is inflammatory autoimmune arthritis involving synovium. / É artrite autoimune inflamatória que envolve a sinóvia.
+- C: Gout involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
+- D: Multiple sclerosis is an immune-mediated disease of central nervous system myelin. / É doença imunomediada da mielina no sistema nervoso central.
 
 **Fonte:** [NIAMS · osteoartrite](https://www.niams.nih.gov/health-topics/osteoarthritis)
 
-### B26-028 · ligament-injury · Superavançado
+### H26-028 · hard-ligament-injury · Superavançado
 
-**EN:** A twisting injury damages a ligament at the ankle. Which term names the injury?
+**EN:** After the ankle rolls inward, imaging shows injured lateral ligaments but intact muscle fibers. What is the injury called?
 
-**PT:** Uma torção lesa um ligamento do tornozelo. Qual termo nomeia a lesão?
+**PT:** Depois de virar o tornozelo, a imagem mostra lesão dos ligamentos laterais, com fibras musculares intactas. Como se chama a lesão?
 
 - A. Sprain / Entorse **[correta no arquivo; embaralhada no app]**
 - B. Strain / Distensão muscular
 - C. Contusion / Contusão
 
-**Fundamento:** It injures a ligament. / Lesiona um ligamento.
+**Fundamento:** A sprain injures a ligament. / Lesiona um ligamento.
 
 **Outras alternativas:**
-- B: It injures a muscle or tendon. / Lesiona músculo ou tendão.
-- C: It is tissue injury from a blow without the defining ligament tear. / É lesão por impacto sem a lesão ligamentar que define entorse.
+- B: A strain injures a muscle or tendon. / Lesiona músculo ou tendão.
+- C: The contusion is tissue injury from a blow without the defining ligament tear. / É lesão por impacto sem a lesão ligamentar que define entorse.
 
 **Fonte:** [MedlinePlus · entorses e distensões](https://medlineplus.gov/sprainsandstrains.html)
 
-### B26-029 · muscle-tendon-injury · Avançado
+### H26-029 · hard-muscle-tendon-injury · Superavançado
 
-**EN:** A sudden load injures fibers in the calf muscle. Which term applies?
+**EN:** A sudden sprint tears fibers at the calf muscle-tendon unit while the ankle ligaments remain intact. Which term applies?
 
-**PT:** Uma carga súbita lesa fibras do músculo da panturrilha. Qual termo se aplica?
+**PT:** Uma arrancada rompe fibras na unidade músculo-tendínea da panturrilha, com ligamentos do tornozelo intactos. Qual termo se aplica?
 
 - A. Strain / Distensão muscular **[correta no arquivo; embaralhada no app]**
 - B. Sprain / Entorse
 - C. Contusion / Contusão
 
-**Fundamento:** It injures a muscle or tendon. / Lesiona músculo ou tendão.
+**Fundamento:** A strain injures a muscle or tendon. / Lesiona músculo ou tendão.
 
 **Outras alternativas:**
-- B: It injures a ligament. / Lesiona um ligamento.
-- C: It is tissue injury from a blow without the defining ligament tear. / É lesão por impacto sem a lesão ligamentar que define entorse.
+- B: A sprain injures a ligament. / Lesiona um ligamento.
+- C: The contusion is tissue injury from a blow without the defining ligament tear. / É lesão por impacto sem a lesão ligamentar que define entorse.
 
 **Fonte:** [MedlinePlus · entorses e distensões](https://medlineplus.gov/sprainsandstrains.html)
 
-### B26-030 · crystal-arthritis · Superavançado
+### H26-030 · hard-crystal-arthritis · Superavançado
 
-**EN:** A joint becomes acutely inflamed because of urate crystals. Which condition fits?
+**EN:** Needle-shaped urate crystals trigger an acutely painful, inflamed joint. Which condition does this describe?
 
-**PT:** Uma articulação inflama de modo agudo por cristais de urato. Qual condição corresponde?
+**PT:** Cristais de urato em forma de agulha provocam inflamação aguda e dolorosa de uma articulação. Qual condição é essa?
 
 - A. Gout / Gota **[correta no arquivo; embaralhada no app]**
-- B. Rheumatoid arthritis / Artrite reumatoide
-- C. Osteoarthritis / Osteoartrite
-- D. Sprain / Entorse
+- B. Calcium pyrophosphate deposition disease / Doença por depósito de pirofosfato de cálcio
+- C. Septic arthritis / Artrite séptica
+- D. Rheumatoid arthritis / Artrite reumatoide
 
-**Fundamento:** It involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
+**Fundamento:** Gout involves urate-crystal inflammation of a joint. / Envolve inflamação articular por cristais de urato.
 
 **Outras alternativas:**
-- B: It is inflammatory autoimmune arthritis involving synovium. / É artrite autoimune inflamatória que envolve a sinóvia.
-- C: It involves degeneration of joint structures and cartilage. / Envolve degeneração das estruturas articulares e da cartilagem.
-- D: It injures a ligament. / Lesiona um ligamento.
+- B: Its crystals contain calcium pyrophosphate, not urate. / Seus cristais contêm pirofosfato de cálcio, não urato.
+- C: Infection can cause an acutely hot joint, but it does not produce urate crystals. / Infecção pode causar articulação agudamente quente, mas não produz cristais de urato.
+- D: Autoimmune synovitis does not account for the identified urate crystals. / Sinovite autoimune não explica os cristais de urato identificados.
 
 **Fonte:** [NIAMS · gota](https://www.niams.nih.gov/health-topics/gout)
 
-### B26-031 · nonviral-inflammatory-skin · Avançado
+### H26-031 · hard-nonviral-inflammatory-skin · Superavançado
 
-**EN:** Which disorder is inflammatory and commonly forms scaly plaques without viral reactivation?
+**EN:** A client has chronic, sharply defined scaly plaques on the extensor elbows and knees. Which condition best fits?
 
-**PT:** Qual condição é inflamatória e costuma formar placas com escamas, sem reativação viral?
+**PT:** O cliente tem placas descamativas crônicas e bem delimitadas nos cotovelos e joelhos, nas superfícies extensoras. Qual condição combina melhor?
 
 - A. Psoriasis / Psoríase **[correta no arquivo; embaralhada no app]**
-- B. Shingles / Herpes-zóster
-- C. Cellulitis / Celulite infecciosa
-- D. Impetigo / Impetigo
+- B. Atopic dermatitis / Dermatite atópica
+- C. Tinea corporis / Tínea do corpo
+- D. Seborrheic dermatitis / Dermatite seborreica
 
-**Fundamento:** It is a chronic inflammatory skin disease, not viral reactivation. / É uma doença inflamatória crônica da pele.
+**Fundamento:** Sharply defined scaly plaques on extensor elbows and knees favor psoriasis. / Placas descamativas bem delimitadas nos cotovelos e joelhos extensores favorecem psoríase.
 
 **Outras alternativas:**
-- B: It results from reactivation of varicella-zoster virus. / Resulta da reativação do vírus varicela-zóster.
-- C: It is a bacterial infection of deeper skin tissue. / É infecção bacteriana de tecidos mais profundos da pele.
-- D: It is a superficial bacterial skin infection. / É infecção bacteriana superficial da pele.
+- B: The atopic dermatitis can scale, but the sharply defined extensor plaques favor psoriasis. / Pode descamar, mas as placas bem delimitadas nas superfícies extensoras favorecem psoríase.
+- C: A fungal ring-shaped lesion differs from the described extensor plaques. / A lesão fúngica em anel difere das placas extensoras descritas.
+- D: The seborrheic dermatitis favors oily areas such as scalp and face rather than classic extensor plaques. / Prefere áreas oleosas, como couro cabeludo e face, em vez das placas extensoras clássicas.
 
 **Fonte:** [NIAMS · psoríase](https://www.niams.nih.gov/health-topics/psoriasis)
 
-### B26-032 · deeper-skin-infection · Superavançado
+### H26-032 · hard-deeper-skin-infection · Superavançado
 
-**EN:** Which condition names a bacterial infection spreading through deeper skin tissue?
+**EN:** A warm skin infection spreads with poorly defined edges through the dermis and subcutaneous tissue. Which term fits?
 
-**PT:** Qual condição designa infecção bacteriana que se espalha por tecido cutâneo mais profundo?
+**PT:** Uma infecção cutânea quente se espalha com bordas pouco definidas pela derme e pelo tecido subcutâneo. Qual termo corresponde?
 
 - A. Cellulitis / Celulite infecciosa **[correta no arquivo; embaralhada no app]**
 - B. Impetigo / Impetigo
-- C. Psoriasis / Psoríase
-- D. Shingles / Herpes-zóster
+- C. Erysipelas / Erisipela
+- D. Localized abscess / Abscesso localizado
 
-**Fundamento:** It is a bacterial infection of deeper skin tissue. / É infecção bacteriana de tecidos mais profundos da pele.
+**Fundamento:** Cellulitis is a bacterial infection of deeper skin tissue. / É infecção bacteriana de tecidos mais profundos da pele.
 
 **Outras alternativas:**
-- B: It is a superficial bacterial skin infection. / É infecção bacteriana superficial da pele.
-- C: It is a chronic inflammatory skin disease, not viral reactivation. / É uma doença inflamatória crônica da pele.
-- D: It results from reactivation of varicella-zoster virus. / Resulta da reativação do vírus varicela-zóster.
+- B: The impetigo mainly produces superficial crusted lesions, not diffuse deeper inflammation. / Produz sobretudo lesões superficiais com crosta, não inflamação difusa profunda.
+- C: The erysipelas is usually more superficial and sharply demarcated than the area described. / Costuma ser mais superficial e bem delimitada que a área descrita.
+- D: The localized abscess forms a localized collection rather than diffuse spreading inflammation. / Forma coleção localizada, em vez de inflamação difusa que se espalha.
 
 **Fonte:** [MedlinePlus · celulite infecciosa](https://medlineplus.gov/ency/article/000855.htm)
 
-### B26-033 · new-calf-swelling · Superavançado
+### H26-033 · hard-new-calf-swelling · Superavançado
 
-**EN:** A client reports a newly swollen, warm calf after a long flight. What should happen before any leg work?
+**EN:** One calf is newly swollen and warm after a long flight. The client requests deep leg work. Which first step is safest?
 
-**PT:** Após voo longo, o cliente relata panturrilha inchada e quente há pouco tempo. O que fazer antes de trabalhar a perna?
+**PT:** Uma panturrilha ficou inchada e quente após um voo longo. O cliente pede trabalho profundo na perna. Qual primeiro passo é mais seguro?
 
 - A. Defer massage and arrange prompt medical assessment / Adiar a massagem e orientar avaliação médica rápida **[correta no arquivo; embaralhada no app]**
-- B. Massage proximally to move fluid away / Massagear acima da área para deslocar líquido
-- C. Use heat first and reassess swelling / Aplicar calor antes e reavaliar o inchaço
-- D. Treat the other leg and ignore the symptom / Atender a outra perna e ignorar o sintoma
+- B. Avoid deep work on that calf but use light drainage there / Evitar pressão profunda na panturrilha, mas fazer drenagem leve ali
+- C. Apply cold to the calf, then reassess it during the visit / Aplicar frio na panturrilha e reavaliá-la durante a visita
+- D. Work on the opposite leg and arrange a routine check later / Trabalhar na outra perna e marcar avaliação de rotina depois
 
 **Fundamento:** New unilateral warmth and swelling warrant medical assessment for a possible clot before massage. / Inchaço e calor unilateral novos pedem avaliação médica de possível trombo antes da massagem.
 
 **Outras alternativas:**
-- B: A possible clot makes local or proximal massage unsafe. / Suspeita de trombo torna insegura a massagem local ou próxima.
-- C: Heat does not rule out a clot. / Calor não exclui trombo.
-- D: A new unilateral symptom requires assessment before an elective session. / O sintoma unilateral novo exige avaliação antes da sessão.
+- B: New unilateral warmth and swelling need evaluation before any local leg work. / Calor e inchaço novos de um lado exigem avaliação antes de qualquer trabalho local.
+- C: Cold does not establish the cause or clear the need for medical assessment. / Frio não define a causa nem elimina a necessidade de avaliação médica.
+- D: The new finding calls for prompt assessment before elective leg work. / O achado novo pede avaliação rápida antes do trabalho eletivo nas pernas.
 
 **Fonte:** [CDC · sinais de trombose e embolia](https://www.cdc.gov/blood-clots/about/)
 
-### B26-034 · anticoagulant-pressure · Superavançado
+### H26-034 · hard-anticoagulant-pressure · Superavançado
 
-**EN:** A client taking an anticoagulant shows new bruises after routine pressure. Which adjustment best addresses the risk?
+**EN:** A client taking an anticoagulant has fresh bruising after the previous session. Which plan responds to that finding?
 
-**PT:** Um cliente que usa anticoagulante apresenta novos hematomas após pressão habitual. Qual ajuste responde melhor ao risco?
+**PT:** Um cliente que usa anticoagulante apresenta hematomas novos após a sessão anterior. Qual plano responde a esse achado?
 
-- A. Reduce pressure, avoid bruised areas, and reassess / Reduzir a pressão, evitar áreas com hematoma e reavaliar **[correta no arquivo; embaralhada no app]**
-- B. Increase pressure until the tissue warms / Aumentar a pressão até o tecido aquecer
-- C. Continue the same plan because bruising is expected / Manter o plano porque hematomas são esperados
-- D. Tell the client to stop the medication / Mandar o cliente parar o medicamento
+- A. Reassess the bruising, lighten pressure if treatment is appropriate, and advise prescriber contact for unusual bruising / Reavaliar os hematomas, aliviar a pressão se o atendimento for adequado e orientar contato com o prescritor se os hematomas forem incomuns **[correta no arquivo; embaralhada no app]**
+- B. Use the previous pressure but avoid only visible bruises / Repetir a pressão anterior e evitar apenas os hematomas visíveis
+- C. Use deep pressure only where the skin looks clear / Usar pressão profunda apenas onde a pele parece normal
+- D. Ask the client to delay the next medication dose / Pedir ao cliente que atrase a próxima dose do medicamento
 
-**Fundamento:** Anticoagulants increase bleeding concerns. The practitioner adjusts touch and refers medication questions to the prescriber. / Anticoagulantes aumentam a preocupação com sangramento. O profissional ajusta o toque e encaminha dúvidas sobre remédio ao prescritor.
+**Fundamento:** Anticoagulants raise bleeding risk. Unusual bruising warrants medical advice before stronger pressure. / Anticoagulantes aumentam o risco de sangramento. Hematomas incomuns pedem orientação médica antes de pressão forte.
 
 **Outras alternativas:**
-- B: More pressure raises the chance of bruising. / Mais pressão aumenta o risco de hematomas.
-- C: New bruising calls for reassessment. / Hematomas novos pedem reavaliação.
-- D: Changing prescribed medication exceeds massage scope. / Alterar medicação prescrita excede o escopo da massagem.
+- B: Fresh bruising warrants reassessment of pressure beyond the visible marks. / Hematomas novos pedem reavaliação da pressão além das marcas visíveis.
+- C: Anticoagulation raises bruising risk even where no mark is visible. / O anticoagulante aumenta o risco de hematoma mesmo onde não há marca visível.
+- D: The therapist should not change a prescribed medication schedule. / O terapeuta não deve alterar o horário de medicamento prescrito.
 
-**Fonte:** [NHS · sangramento com anticoagulantes](https://www.nhs.uk/medicines/anticoagulants/side-effects/)
+**Fonte:** [American Heart Association · anticoagulantes e hematomas](https://www.heart.org/en/health-topics/atrial-fibrillation/treatment-and-prevention-of-atrial-fibrillation/atrial-fibrillation-medications)
 
-### B26-035 · fever-before-session · Superavançado
+### H26-035 · hard-fever-before-session · Superavançado
 
-**EN:** A client arrives with fever and a new productive cough. Which action fits an elective massage visit?
+**EN:** A client arrives febrile with a new productive cough but wants the booked massage. Which response fits an elective visit?
 
-**PT:** O cliente chega com febre e tosse produtiva nova. Qual conduta cabe numa sessão eletiva?
+**PT:** O cliente chega com febre e tosse produtiva recente, mas quer manter a massagem marcada. Qual resposta cabe numa visita eletiva?
 
 - A. Postpone the session and advise medical assessment as appropriate / Adiar a sessão e orientar avaliação médica quando cabível **[correta no arquivo; embaralhada no app]**
-- B. Massage only the back while avoiding the chest / Massagear só as costas e evitar o tórax
-- C. Use a mask and continue the full session / Usar máscara e manter a sessão completa
-- D. Diagnose influenza before deciding / Diagnosticar gripe antes de decidir
+- B. Shorten the session and use lighter pressure / Encurtar a sessão e usar pressão mais leve
+- C. Work on the feet and avoid the chest / Trabalhar nos pés e evitar o tórax
+- D. Wait in the room until the fever falls, then continue / Esperar a febre baixar na sala e então continuar
 
 **Fundamento:** Fever with new respiratory symptoms calls for postponing elective close-contact care. / Febre e sintomas respiratórios novos pedem adiamento de atendimento eletivo com contato próximo.
 
 **Outras alternativas:**
-- B: A systemic illness changes the whole visit. / Uma doença sistêmica muda a sessão inteira.
-- C: A mask alone does not settle the illness or exposure risk. / A máscara sozinha não resolve a doença nem o risco de exposição.
-- D: The therapist can defer without making a diagnosis. / O profissional pode adiar sem diagnosticar.
+- B: Changing pressure does not address fever and an acute cough. / Mudar a pressão não resolve a febre e a tosse aguda.
+- C: Avoiding the chest does not resolve the acute illness or exposure concern. / Evitar o tórax não resolve a doença aguda nem a exposição.
+- D: A temporary change during the visit does not make elective treatment appropriate. / Uma mudança passageira durante a visita não torna adequado o atendimento eletivo.
 
 **Fonte:** [CDC · doença respiratória ativa](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html)
 
-### B26-036 · reduced-sensation-heat · Superavançado
+### H26-036 · hard-reduced-sensation-heat · Superavançado
 
-**EN:** A client cannot reliably sense temperature in one foot. What should the therapist do with a planned hot pack there?
+**EN:** A client cannot tell warm from hot on one foot. The plan includes a hot pack on that foot. Which change protects the client?
 
-**PT:** O cliente não percebe bem a temperatura em um dos pés. O que fazer com a compressa quente planejada para esse pé?
+**PT:** O cliente não distingue morno de quente em um pé. O plano prevê compressa quente nesse pé. Qual mudança o protege?
 
 - A. Omit the hot pack on that foot and reassess the plan / Não usar a compressa quente nesse pé e reavaliar o plano **[correta no arquivo; embaralhada no app]**
-- B. Increase heat until the client feels it / Aumentar o calor até o cliente sentir
-- C. Leave the pack longer at a lower setting / Deixar a compressa por mais tempo em temperatura menor
-- D. Ask the client to report discomfort and proceed / Pedir que avise se doer e prosseguir
+- B. Lower the pack temperature and lengthen the contact time / Diminuir a temperatura da compressa e aumentar o tempo
+- C. Add one towel layer and ask the client to report heat / Acrescentar uma toalha e pedir ao cliente que avise se estiver quente
+- D. Test the pack on the other foot before applying it / Testar a compressa no outro pé antes de aplicá-la
 
 **Fundamento:** Impaired temperature sensation makes local heat unsafe because the client cannot monitor it reliably. / Sensibilidade térmica alterada torna o calor local inseguro, pois o cliente não consegue monitorá-lo bem.
 
 **Outras alternativas:**
-- B: Reduced sensation removes reliable warning of a burn. / Sensibilidade reduzida tira o alerta confiável de queimadura.
-- C: Longer exposure still risks injury when sensation is impaired. / Mais tempo ainda traz risco com sensibilidade alterada.
-- D: The client may not detect harmful heat. / O cliente pode não perceber calor lesivo.
+- B: Longer contact can still cause injury when heat sensation is unreliable. / Contato mais longo ainda pode lesionar quando a percepção de calor é falha.
+- C: The client cannot reliably detect excessive heat on that foot. / O cliente não percebe com segurança o calor excessivo nesse pé.
+- D: Normal sensation on the other foot cannot protect the impaired foot. / Sensibilidade normal no outro pé não protege o pé com sensibilidade reduzida.
 
-**Fonte:** [MedlinePlus · dormência e formigamento](https://medlineplus.gov/ency/article/003206.htm)
+**Fonte:** [ABMP · sintomas neurológicos durante massagem](https://www.abmp.com/Massage-and-Bodywork-Magazine/Issues/novemberdecember-2023/put-your-shoulder-into-it-part-2)
 
-### B26-037 · hypoglycemia-signs · Superavançado
+### H26-037 · hard-hypoglycemia-signs · Superavançado
 
-**EN:** During intake, a client with diabetes becomes shaky, sweaty, and confused. What is the immediate priority?
+**EN:** During intake, a client with diabetes becomes sweaty, shaky, and confused and cannot follow directions. What is the priority?
 
-**PT:** Na avaliação, um cliente com diabetes fica trêmulo, suando e confuso. Qual é a prioridade imediata?
+**PT:** Durante a avaliação inicial, um cliente com diabetes sua, treme, fica confuso e não consegue seguir orientações. Qual é a prioridade?
 
 - A. Stop the session and seek emergency help; use the client’s plan only when safe / Parar a sessão e pedir socorro; seguir o plano do cliente apenas quando for seguro **[correta no arquivo; embaralhada no app]**
-- B. Begin deep massage to improve circulation / Começar massagem profunda para melhorar a circulação
-- C. Wait for the confusion to pass without acting / Esperar a confusão passar sem agir
-- D. Give insulin from the client’s bag / Aplicar insulina da bolsa do cliente
+- B. Give an oral carbohydrate while the client remains confused / Oferecer carboidrato por via oral enquanto o cliente segue confuso
+- C. Pause the massage and wait for the client to feel better / Pausar a massagem e esperar o cliente melhorar
+- D. Ask the client to adjust the next insulin dose / Pedir ao cliente que ajuste a próxima dose de insulina
 
 **Fundamento:** Shaking, sweating, and confusion can signal severe hypoglycemia. Stop care and seek urgent help. Do not give anything by mouth if swallowing is unsafe. / Tremor, suor e confusão podem indicar hipoglicemia grave. Pare e peça ajuda urgente. Não ofereça nada pela boca se a deglutição não for segura.
 
 **Outras alternativas:**
-- B: Massage does not treat suspected low blood sugar. / Massagem não trata possível queda de glicose.
-- C: Confusion warrants prompt action. / Confusão exige ação rápida.
-- D: Insulin can worsen low blood sugar and administration exceeds this role. / Insulina pode piorar glicose baixa, e aplicá-la excede esse papel.
+- B: Confusion makes swallowing safety uncertain; get urgent help and follow the emergency plan when safe. / A confusão torna incerta a deglutição; peça ajuda urgente e siga o plano de emergência quando for seguro.
+- C: The client cannot follow directions and needs urgent action. / O cliente não consegue seguir orientações e precisa de ação urgente.
+- D: Medication adjustment is outside the therapist’s role and does not address the immediate crisis. / Alterar medicamento está fora do papel do terapeuta e não atende à urgência.
 
 **Fonte:** [CDC · hipoglicemia](https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html)
 
 ## Cinesiologia
 
-### B26-012 · tendon-tension · Superavançado
+### H26-012 · hard-tendon-tension · Superavançado
 
-**EN:** Which receptor monitors force transmitted through a tendon?
+**EN:** A tendon sensor reports rising force during a sustained contraction. Which receptor supplies that feedback?
 
-**PT:** Qual receptor monitora a força transmitida por um tendão?
+**PT:** Um sensor no tendão informa aumento de força durante uma contração sustentada. Qual receptor fornece esse sinal?
 
 - A. Golgi tendon organ / Órgão tendinoso de Golgi **[correta no arquivo; embaralhada no app]**
 - B. Muscle spindle / Fuso muscular
 - C. Pacinian corpuscle / Corpúsculo de Pacini
 - D. Ruffini ending / Terminação de Ruffini
 
-**Fundamento:** It senses tension transmitted through a tendon. / Detecta tensão transmitida pelo tendão.
+**Fundamento:** The golgi tendon organ senses tension transmitted through a tendon. / Detecta tensão transmitida pelo tendão.
 
 **Outras alternativas:**
-- B: It senses changes in skeletal muscle length. / Detecta mudanças no comprimento do músculo.
-- C: It responds to deep pressure and rapid vibration. / Responde à pressão profunda e à vibração rápida.
-- D: It responds to skin or joint-capsule stretch. / Responde ao estiramento da pele ou cápsula articular.
+- B: The muscle spindle senses changes in skeletal muscle length. / Detecta mudanças no comprimento do músculo.
+- C: The pacinian corpuscle responds to deep pressure and rapid vibration. / Responde à pressão profunda e à vibração rápida.
+- D: The ruffini ending responds to skin or joint-capsule stretch. / Responde ao estiramento da pele ou cápsula articular.
 
 **Fonte:** [OpenStax · receptores sensoriais](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)
 
-### B26-013 · muscle-length · Superavançado
+### H26-013 · hard-muscle-length · Superavançado
 
-**EN:** A quick muscle stretch activates which proprioceptor within the muscle belly?
+**EN:** A sudden stretch changes a muscle-belly receptor signal before tendon tension rises much. Which receptor responds first?
 
-**PT:** Um alongamento rápido ativa qual proprioceptor no ventre muscular?
+**PT:** Um alongamento rápido altera o sinal de um receptor no ventre muscular antes de grande aumento da tensão no tendão. Qual receptor responde?
 
 - A. Muscle spindle / Fuso muscular **[correta no arquivo; embaralhada no app]**
 - B. Golgi tendon organ / Órgão tendinoso de Golgi
 - C. Pacinian corpuscle / Corpúsculo de Pacini
 
-**Fundamento:** It senses changes in skeletal muscle length. / Detecta mudanças no comprimento do músculo.
+**Fundamento:** The muscle spindle senses changes in skeletal muscle length. / Detecta mudanças no comprimento do músculo.
 
 **Outras alternativas:**
-- B: It senses tension transmitted through a tendon. / Detecta tensão transmitida pelo tendão.
-- C: It responds to deep pressure and rapid vibration. / Responde à pressão profunda e à vibração rápida.
+- B: The golgi tendon organ senses tension transmitted through a tendon. / Detecta tensão transmitida pelo tendão.
+- C: The pacinian corpuscle responds to deep pressure and rapid vibration. / Responde à pressão profunda e à vibração rápida.
 
 **Fonte:** [OpenStax · receptores sensoriais](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception)
 
-### B26-014 · opposing-muscle · Superavançado
+### H26-014 · hard-opposing-muscle · Superavançado
 
-**EN:** During elbow flexion, activation of the flexors reduces activation of the extensors. Which process explains this?
+**EN:** As elbow flexors contract, neural drive to the opposing extensors decreases. Which mechanism links the two muscle groups?
 
-**PT:** Na flexão do cotovelo, a ativação dos flexores reduz a dos extensores. Qual processo explica isso?
+**PT:** Quando os flexores do cotovelo contraem, o comando neural aos extensores opostos diminui. Qual mecanismo liga os dois grupos?
 
 - A. Reciprocal inhibition / Inibição recíproca **[correta no arquivo; embaralhada no app]**
 - B. Autogenic inhibition / Inibição autogênica
@@ -1594,11 +1594,11 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · contrações musculares](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension)
 
-### B26-015 · same-muscle-inhibition · Superavançado
+### H26-015 · hard-same-muscle-inhibition · Superavançado
 
-**EN:** Tension feedback from a muscle tendon reduces activation of that same muscle. Which term fits?
+**EN:** Tension in one muscle activates a tendon receptor and inhibits that same muscle. Which mechanism is described?
 
-**PT:** O retorno da tensão de um tendão reduz a ativação do mesmo músculo. Qual termo corresponde?
+**PT:** A tensão de um músculo ativa um receptor tendíneo e inibe esse mesmo músculo. Qual mecanismo foi descrito?
 
 - A. Autogenic inhibition / Inibição autogênica **[correta no arquivo; embaralhada no app]**
 - B. Reciprocal inhibition / Inibição recíproca
@@ -1614,11 +1614,11 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · contrações musculares](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension)
 
-### B26-016 · controlled-lowering · Superavançado
+### H26-016 · hard-controlled-lowering · Superavançado
 
-**EN:** The elbow flexors stay active as a client lowers a weight and the elbow extends. What contraction do the flexors perform?
+**EN:** A client lowers a cup in a controlled arc. The elbow extends while its flexors remain active. What do the flexors do?
 
-**PT:** Os flexores seguem ativos enquanto o cliente abaixa um peso e o cotovelo estende. Qual contração ocorre?
+**PT:** O cliente abaixa uma xícara de modo controlado. O cotovelo estende enquanto os flexores seguem ativos. Que contração eles fazem?
 
 - A. Eccentric contraction / Contração excêntrica **[correta no arquivo; embaralhada no app]**
 - B. Concentric contraction / Contração concêntrica
@@ -1634,11 +1634,11 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · contrações musculares](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension)
 
-### B26-017 · lifting-shortening · Avançado
+### H26-017 · hard-lifting-shortening · Superavançado
 
-**EN:** The elbow flexors shorten while lifting a weight. What contraction is this?
+**EN:** A client raises a cup toward the mouth. Elbow flexors stay active while the elbow flexes. What do those muscles do?
 
-**PT:** Os flexores do cotovelo encurtam ao levantar um peso. Qual é a contração?
+**PT:** O cliente leva uma xícara à boca. Os flexores seguem ativos enquanto o cotovelo flexiona. Que contração eles fazem?
 
 - A. Concentric contraction / Contração concêntrica **[correta no arquivo; embaralhada no app]**
 - B. Eccentric contraction / Contração excêntrica
@@ -1654,11 +1654,11 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · contrações musculares](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension)
 
-### B26-018 · static-hold · Avançado
+### H26-018 · hard-static-hold · Superavançado
 
-**EN:** The client holds a weight still with the elbow at 90 degrees. Which contraction predominates in the elbow flexors?
+**EN:** A client keeps a cup motionless halfway to the mouth. Elbow flexors produce force without changing length. Which contraction fits?
 
-**PT:** O cliente sustenta um peso com o cotovelo parado a 90 graus. Qual contração predomina nos flexores?
+**PT:** O cliente segura uma xícara imóvel no meio do caminho até a boca. Os flexores fazem força sem mudar de comprimento. Qual contração é essa?
 
 - A. Isometric contraction / Contração isométrica **[correta no arquivo; embaralhada no app]**
 - B. Concentric contraction / Contração concêntrica
@@ -1674,51 +1674,51 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 
 **Fonte:** [OpenStax · contrações musculares](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension)
 
-### B26-019 · deltoid-distal-attachment · Superavançado
+### H26-019 · hard-deltoid-distal-attachment · Superavançado
 
-**EN:** Which landmark receives the distal attachment of deltoid?
+**EN:** A therapist traces the deltoid from its shoulder origins to its distal attachment on the arm. Which bony landmark receives it?
 
-**PT:** Qual marco ósseo recebe a fixação distal do deltoide?
+**PT:** O terapeuta acompanha o deltoide desde as origens no ombro até a inserção distal no braço. Qual marco ósseo recebe essa inserção?
 
 - A. Deltoid tuberosity of the humerus / Tuberosidade deltoidea do úmero **[correta no arquivo; embaralhada no app]**
 - B. Acromion of the scapula / Acrômio da escápula
 - C. Lateral clavicle / Porção lateral da clavícula
 - D. Spine of the scapula / Espinha da escápula
 
-**Fundamento:** It receives the deltoid insertion. / Recebe a inserção do deltoide.
+**Fundamento:** The deltoid tuberosity of the humerus receives the deltoid insertion. / Recebe a inserção do deltoide.
 
 **Outras alternativas:**
-- B: It contributes to deltoid origin. / Participa da origem do deltoide.
-- C: It contributes to deltoid origin. / Participa da origem do deltoide.
-- D: It contributes to posterior deltoid origin. / Participa da origem posterior do deltoide.
+- B: The acromion of the scapula contributes to deltoid origin. / Participa da origem do deltoide.
+- C: The lateral clavicle contributes to deltoid origin. / Participa da origem do deltoide.
+- D: The spine of the scapula contributes to posterior deltoid origin. / Participa da origem posterior do deltoide.
 
 **Fonte:** [OpenStax · músculos da cintura escapular](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)
 
-### B26-020 · subscapularis-origin · Superavançado
+### H26-020 · hard-subscapularis-origin · Superavançado
 
-**EN:** Which surface gives origin to subscapularis?
+**EN:** A muscle covers the anterior face of the scapula and inserts on the lesser tubercle. Which surface is its origin?
 
-**PT:** Qual superfície dá origem ao subescapular?
+**PT:** Um músculo cobre a face anterior da escápula e se insere no tubérculo menor. Qual superfície é sua origem?
 
 - A. Subscapular fossa / Fossa subescapular **[correta no arquivo; embaralhada no app]**
 - B. Infraspinous fossa / Fossa infraespinal
 - C. Supraspinous fossa / Fossa supraespinal
 - D. Lesser tubercle of the humerus / Tubérculo menor do úmero
 
-**Fundamento:** It is the origin on the anterior scapula for subscapularis. / É a origem do subescapular na face anterior da escápula.
+**Fundamento:** The subscapular fossa is the origin on the anterior scapula for subscapularis. / É a origem do subescapular na face anterior da escápula.
 
 **Outras alternativas:**
-- B: It lies below the scapular spine and gives origin to infraspinatus. / Fica abaixo da espinha escapular e origina o infraespinal.
-- C: It lies above the scapular spine and gives origin to supraspinatus. / Fica acima da espinha escapular e origina o supraespinal.
-- D: It receives the subscapularis insertion. / Recebe a inserção do subescapular.
+- B: The infraspinous fossa lies below the scapular spine and gives origin to infraspinatus. / Fica abaixo da espinha escapular e origina o infraespinal.
+- C: The supraspinous fossa lies above the scapular spine and gives origin to supraspinatus. / Fica acima da espinha escapular e origina o supraespinal.
+- D: The lesser tubercle of the humerus receives the subscapularis insertion. / Recebe a inserção do subescapular.
 
 **Fonte:** [OpenStax · músculos da cintura escapular](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)
 
-### B26-021 · scapular-retraction · Superavançado
+### H26-021 · hard-scapular-retraction · Superavançado
 
-**EN:** Which muscle group inserts on the medial scapular border and retracts the scapula?
+**EN:** The scapula retracts and rotates downward without elevation. Which muscle group runs from the spine to its medial border and produces that pattern?
 
-**PT:** Qual grupo muscular se fixa na borda medial e retrai a escápula?
+**PT:** A escápula retrai e roda para baixo sem elevação. Qual grupo muscular vai da coluna à borda medial e produz esse padrão?
 
 - A. Rhomboids / Romboides **[correta no arquivo; embaralhada no app]**
 - B. Serratus anterior / Serrátil anterior
@@ -1728,252 +1728,252 @@ O gabarito e cada alternativa têm motivo de revisão. As fontes sustentam o con
 **Fundamento:** They retract the scapula through medial-border attachments. / Retraem a escápula por fixações na borda medial.
 
 **Outras alternativas:**
-- B: It protracts and upwardly rotates the scapula. / Faz protração e rotação superior da escápula.
-- C: It elevates and downwardly rotates the scapula. / Eleva e faz rotação inferior da escápula.
-- D: It elevates and helps upwardly rotate the scapula. / Eleva e ajuda na rotação superior da escápula.
+- B: The serratus anterior protracts and upwardly rotates the scapula. / Faz protração e rotação superior da escápula.
+- C: The levator scapulae elevates and downwardly rotates the scapula. / Eleva e faz rotação inferior da escápula.
+- D: The upper trapezius elevates and helps upwardly rotate the scapula. / Eleva e ajuda na rotação superior da escápula.
 
 **Fonte:** [OpenStax · músculos da cintura escapular](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)
 
-### B26-022 · accessory-motion · Avançado
+### H26-022 · hard-accessory-motion · Superavançado
 
-**EN:** Small passive gliding between joint surfaces is an example of what?
+**EN:** The clinician detects a small passive glide between joint surfaces that the client cannot produce alone. What is being assessed?
 
-**PT:** Pequeno deslizamento passivo entre superfícies articulares exemplifica o quê?
+**PT:** O profissional percebe um pequeno deslizamento passivo entre superfícies articulares que o cliente não produz sozinho. O que está sendo avaliado?
 
 - A. Joint play / Movimento acessório articular **[correta no arquivo; embaralhada no app]**
 - B. Active range of motion / Amplitude de movimento ativa
 - C. Passive range of motion / Amplitude de movimento passiva
 - D. Resisted movement / Movimento resistido
 
-**Fundamento:** It is small accessory movement within a joint. / É o pequeno movimento acessório dentro da articulação.
+**Fundamento:** Joint play is small accessory movement within a joint. / É o pequeno movimento acessório dentro da articulação.
 
 **Outras alternativas:**
 - B: The client moves the joint using their own muscles. / O cliente move a articulação com seus músculos.
 - C: The examiner moves the relaxed joint. / O examinador move a articulação relaxada.
 - D: The client moves or holds against opposing force. / O cliente move ou sustenta contra uma força oposta.
 
-**Fonte:** [Manual de mobilização · movimento articular acessório](https://www.clinicians-view.com/University/PDF/JMC01/JMC01TextPreview.pdf)
+**Fonte:** [Estudo em PMC · movimento articular acessório](https://pmc.ncbi.nlm.nih.gov/articles/PMC6983015/)
 
-### B26-023 · deltoid-origin · Superavançado
+### H26-023 · hard-deltoid-origin · Superavançado
 
-**EN:** Which landmark belongs to the deltoid origin rather than its humeral insertion?
+**EN:** A deltoid attachment is found on the shoulder girdle rather than on the arm. Which landmark could be an origin?
 
-**PT:** Qual marco pertence à origem do deltoide, em vez da sua inserção no úmero?
+**PT:** Uma fixação do deltoide fica na cintura escapular, e não no braço. Qual marco pode ser uma origem?
 
 - A. Acromion of the scapula / Acrômio da escápula **[correta no arquivo; embaralhada no app]**
 - B. Deltoid tuberosity of the humerus / Tuberosidade deltoidea do úmero
 - C. Lesser tubercle of the humerus / Tubérculo menor do úmero
 - D. Greater tubercle of the humerus / Tubérculo maior do úmero
 
-**Fundamento:** It contributes to deltoid origin. / Participa da origem do deltoide.
+**Fundamento:** The acromion of the scapula contributes to deltoid origin. / Participa da origem do deltoide.
 
 **Outras alternativas:**
-- B: It receives the deltoid insertion. / Recebe a inserção do deltoide.
-- C: It receives the subscapularis insertion. / Recebe a inserção do subescapular.
-- D: It receives insertions of several rotator-cuff muscles. / Recebe inserções de vários músculos do manguito rotador.
+- B: The deltoid tuberosity of the humerus receives the deltoid insertion. / Recebe a inserção do deltoide.
+- C: The lesser tubercle of the humerus receives the subscapularis insertion. / Recebe a inserção do subescapular.
+- D: The greater tubercle of the humerus receives insertions of several rotator-cuff muscles. / Recebe inserções de vários músculos do manguito rotador.
 
 **Fonte:** [OpenStax · músculos da cintura escapular](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs)
 
 ## Anatomia e fisiologia
 
-### B26-001 · heart-rate · Superavançado
+### H26-001 · hard-heart-rate · Superavançado
 
-**EN:** During an acute threat, which division raises heart rate?
+**EN:** A startled client has a faster pulse and slower bowel activity. Which division best accounts for both changes?
 
-**PT:** Durante uma ameaça aguda, qual divisão aumenta a frequência cardíaca?
+**PT:** Após um susto, o pulso de um cliente acelera e a atividade intestinal diminui. Qual divisão explica melhor as duas mudanças?
 
 - A. Sympathetic division / Divisão simpática **[correta no arquivo; embaralhada no app]**
 - B. Parasympathetic division / Divisão parassimpática
-- C. Somatic motor system / Sistema motor somático
+- C. Enteric nervous system / Sistema nervoso entérico
 
-**Fundamento:** It mobilizes the body during a threat. / Mobiliza o corpo diante de ameaça.
+**Fundamento:** The sympathetic division mobilizes the body during a threat. / Mobiliza o corpo diante de ameaça.
 
 **Outras alternativas:**
-- B: It supports rest and digestion. / Favorece repouso e digestão.
-- C: It drives skeletal muscle contraction. / Controla a contração do músculo esquelético.
+- B: The parasympathetic division supports rest and digestion. / Favorece repouso e digestão.
+- C: Enteric circuits regulate the gut, but they do not account for the faster pulse. / Circuitos entéricos regulam o intestino, mas não explicam o pulso mais rápido.
 
 **Fonte:** [OpenStax · sistema nervoso autônomo](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system)
 
-### B26-002 · digestive-motility · Superavançado
+### H26-002 · hard-digestive-motility · Superavançado
 
-**EN:** A client rests after eating. Which division chiefly supports intestinal activity?
+**EN:** A client rests after lunch. Salivation and intestinal motility increase as the pulse slows. Which division predominates?
 
-**PT:** Um cliente repousa após comer. Qual divisão favorece a atividade intestinal?
+**PT:** Um cliente repousa após o almoço. A salivação e a motilidade intestinal aumentam enquanto o pulso diminui. Qual divisão predomina?
 
 - A. Parasympathetic division / Divisão parassimpática **[correta no arquivo; embaralhada no app]**
 - B. Sympathetic division / Divisão simpática
-- C. Somatic motor system / Sistema motor somático
+- C. Enteric nervous system / Sistema nervoso entérico
 
-**Fundamento:** It supports rest and digestion. / Favorece repouso e digestão.
+**Fundamento:** The parasympathetic division supports rest and digestion. / Favorece repouso e digestão.
 
 **Outras alternativas:**
-- B: It mobilizes the body during a threat. / Mobiliza o corpo diante de ameaça.
-- C: It drives skeletal muscle contraction. / Controla a contração do músculo esquelético.
+- B: The sympathetic division mobilizes the body during a threat. / Mobiliza o corpo diante de ameaça.
+- C: The enteric nervous system contributes to gut activity but does not explain the slower pulse. / Participa da atividade intestinal, mas não explica a queda do pulso.
 
 **Fonte:** [OpenStax · sistema nervoso autônomo](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system)
 
-### B26-003 · skeletal-motor · Avançado
+### H26-003 · hard-skeletal-motor · Superavançado
 
-**EN:** Which system supplies motor commands to skeletal muscle?
+**EN:** A client deliberately contracts the biceps on command. Which system carries the motor instruction to that skeletal muscle?
 
-**PT:** Qual sistema envia comandos motores ao músculo esquelético?
+**PT:** O cliente contrai o bíceps por vontade própria ao receber um comando. Qual sistema leva a ordem motora a esse músculo esquelético?
 
 - A. Somatic motor system / Sistema motor somático **[correta no arquivo; embaralhada no app]**
-- B. Parasympathetic division / Divisão parassimpática
-- C. Sympathetic division / Divisão simpática
-- D. Sensory pathway / Via sensorial
+- B. Autonomic motor system / Sistema motor autônomo
+- C. Somatic sensory pathway / Via sensorial somática
+- D. Spinal reflex circuit / Circuito reflexo medular
 
-**Fundamento:** It drives skeletal muscle contraction. / Controla a contração do músculo esquelético.
+**Fundamento:** The somatic motor system drives skeletal muscle contraction. / Controla a contração do músculo esquelético.
 
 **Outras alternativas:**
-- B: It supports rest and digestion. / Favorece repouso e digestão.
-- C: It mobilizes the body during a threat. / Mobiliza o corpo diante de ameaça.
-- D: It carries information toward the central nervous system. / Conduz informações ao sistema nervoso central.
+- B: The autonomic motor system supplies smooth and cardiac muscle and glands rather than voluntary biceps contraction. / Atua sobre músculo liso, cardíaco e glândulas, não sobre a contração voluntária do bíceps.
+- C: The somatic sensory pathway brings sensory information inward instead of carrying the outgoing command. / Traz informação sensorial, em vez de levar o comando motor.
+- D: A reflex can activate skeletal muscle, but the stem describes a deliberate command. / Um reflexo pode ativar músculo esquelético; o enunciado descreve comando voluntário.
 
 **Fonte:** [OpenStax · sistema nervoso autônomo](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system)
 
-### B26-004 · sensory-root · Superavançado
+### H26-004 · hard-sensory-root · Superavançado
 
-**EN:** A signal from skin enters the spinal cord through which root?
+**EN:** A pinprick on the forearm sends an afferent signal into the spinal cord. Which root carries it?
 
-**PT:** Por qual raiz entra na medula o sinal vindo da pele?
+**PT:** Uma picada no antebraço envia um sinal aferente para a medula. Por qual raiz ele entra?
 
 - A. Dorsal root / Raiz dorsal **[correta no arquivo; embaralhada no app]**
 - B. Ventral root / Raiz ventral
-- C. Vagus nerve / Nervo vago
+- C. Dorsal root ganglion / Gânglio da raiz dorsal
 
-**Fundamento:** It carries sensory input into the spinal cord. / Conduz informação sensorial para a medula.
+**Fundamento:** The dorsal root carries sensory input into the spinal cord. / Conduz informação sensorial para a medula.
 
 **Outras alternativas:**
-- B: It carries motor output away from the spinal cord. / Conduz comandos motores para fora da medula.
-- C: It carries major parasympathetic output to thoracic and abdominal organs. / Conduz importante saída parassimpática para órgãos torácicos e abdominais.
+- B: The ventral root carries motor output away from the spinal cord. / Conduz comandos motores para fora da medula.
+- C: The dorsal root ganglion contains sensory neuron cell bodies; the question asks for the root entering the cord. / Contém corpos celulares sensitivos; a pergunta pede a raiz que entra na medula.
 
 **Fonte:** [OpenStax · medula espinal e nervos](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-spinal-cord)
 
-### B26-005 · motor-root · Superavançado
+### H26-005 · hard-motor-root · Superavançado
 
-**EN:** A spinal motor command leaves through which root?
+**EN:** A motor signal travels from the spinal cord to an arm muscle. Which root does the signal leave through?
 
-**PT:** Por qual raiz sai um comando motor da medula?
+**PT:** Um sinal motor vai da medula para um músculo do braço. Por qual raiz ele sai?
 
 - A. Ventral root / Raiz ventral **[correta no arquivo; embaralhada no app]**
 - B. Dorsal root / Raiz dorsal
-- C. Vagus nerve / Nervo vago
+- C. Dorsal root ganglion / Gânglio da raiz dorsal
 
-**Fundamento:** It carries motor output away from the spinal cord. / Conduz comandos motores para fora da medula.
+**Fundamento:** The ventral root carries motor output away from the spinal cord. / Conduz comandos motores para fora da medula.
 
 **Outras alternativas:**
-- B: It carries sensory input into the spinal cord. / Conduz informação sensorial para a medula.
-- C: It carries major parasympathetic output to thoracic and abdominal organs. / Conduz importante saída parassimpática para órgãos torácicos e abdominais.
+- B: The dorsal root carries sensory input into the spinal cord. / Conduz informação sensorial para a medula.
+- C: The dorsal root ganglion houses sensory cell bodies rather than outgoing motor axons. / Abriga corpos celulares sensitivos, não axônios motores de saída.
 
 **Fonte:** [OpenStax · medula espinal e nervos](https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-spinal-cord)
 
-### B26-006 · blood-filter · Avançado
+### H26-006 · hard-blood-filter · Superavançado
 
-**EN:** Which organ filters blood rather than lymph?
+**EN:** A structure in the left upper abdomen filters circulating blood, not lymph. Which structure is it?
 
-**PT:** Qual órgão filtra sangue em vez de linfa?
+**PT:** Uma estrutura no lado superior esquerdo do abdome filtra sangue circulante, e não linfa. Qual é?
 
 - A. Spleen / Baço **[correta no arquivo; embaralhada no app]**
 - B. Lymph node / Linfonodo
 - C. Thymus / Timo
 
-**Fundamento:** It filters blood and contributes to immune surveillance. / Filtra o sangue e participa da vigilância imune.
+**Fundamento:** The spleen filters blood and contributes to immune surveillance. / Filtra o sangue e participa da vigilância imune.
 
 **Outras alternativas:**
-- B: It filters lymph along lymphatic vessels. / Filtra a linfa ao longo dos vasos linfáticos.
-- C: It supports maturation of T lymphocytes. / Participa da maturação dos linfócitos T.
+- B: The lymph node filters lymph along lymphatic vessels. / Filtra a linfa ao longo dos vasos linfáticos.
+- C: The thymus supports maturation of T lymphocytes. / Participa da maturação dos linfócitos T.
 
 **Fonte:** [OpenStax · órgãos linfáticos](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
 
-### B26-007 · lymph-filter · Avançado
+### H26-007 · hard-lymph-filter · Superavançado
 
-**EN:** A small organ lies along a lymphatic vessel and filters its contents. What is it?
+**EN:** A practitioner palpates a small immune structure along a lymphatic vessel. Which structure filters the fluid in that vessel?
 
-**PT:** Um pequeno órgão fica no trajeto de um vaso linfático e filtra seu conteúdo. Qual é?
+**PT:** O profissional palpa uma pequena estrutura imune no trajeto de um vaso linfático. Qual estrutura filtra o líquido desse vaso?
 
 - A. Lymph node / Linfonodo **[correta no arquivo; embaralhada no app]**
 - B. Spleen / Baço
 - C. Thymus / Timo
 - D. Thoracic duct / Ducto torácico
 
-**Fundamento:** It filters lymph along lymphatic vessels. / Filtra a linfa ao longo dos vasos linfáticos.
+**Fundamento:** The lymph node filters lymph along lymphatic vessels. / Filtra a linfa ao longo dos vasos linfáticos.
 
 **Outras alternativas:**
-- B: It filters blood and contributes to immune surveillance. / Filtra o sangue e participa da vigilância imune.
-- C: It supports maturation of T lymphocytes. / Participa da maturação dos linfócitos T.
-- D: It returns lymph to the venous circulation. / Devolve linfa à circulação venosa.
+- B: The spleen filters blood and contributes to immune surveillance. / Filtra o sangue e participa da vigilância imune.
+- C: The thymus supports maturation of T lymphocytes. / Participa da maturação dos linfócitos T.
+- D: The thoracic duct returns lymph to the venous circulation. / Devolve linfa à circulação venosa.
 
 **Fonte:** [OpenStax · órgãos linfáticos](https://openstax.org/books/anatomy-and-physiology-2e/pages/21-1-anatomy-of-the-lymphatic-and-immune-systems)
 
-### B26-008 · skin-vessels · Avançado
+### H26-008 · hard-skin-vessels · Superavançado
 
-**EN:** Which skin layer contains blood vessels beneath the epidermis?
+**EN:** A superficial abrasion reaches a skin layer with capillaries but stays above subcutaneous fat. Which layer was reached?
 
-**PT:** Qual camada da pele contém vasos abaixo da epiderme?
+**PT:** Uma escoriação alcança uma camada da pele com capilares, mas não chega à gordura subcutânea. Qual camada foi atingida?
 
 - A. Dermis / Derme **[correta no arquivo; embaralhada no app]**
 - B. Epidermis / Epiderme
 - C. Hypodermis / Hipoderme
 
-**Fundamento:** It contains vessels, nerves, and many skin appendages. / Contém vasos, nervos e vários anexos da pele.
+**Fundamento:** The dermis contains vessels, nerves, and many skin appendages. / Contém vasos, nervos e vários anexos da pele.
 
 **Outras alternativas:**
-- B: It forms the superficial epithelial layer. / Forma a camada epitelial superficial.
-- C: It is subcutaneous tissue beneath the dermis. / É o tecido subcutâneo abaixo da derme.
+- B: The epidermis forms the superficial epithelial layer. / Forma a camada epitelial superficial.
+- C: The hypodermis is subcutaneous tissue beneath the dermis. / É o tecido subcutâneo abaixo da derme.
 
 **Fonte:** [OpenStax · camadas da pele](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin)
 
-### B26-009 · exchange-vessel · Avançado
+### H26-009 · hard-exchange-vessel · Superavançado
 
-**EN:** At which vessel type do gases and nutrients cross between blood and tissue?
+**EN:** Blood reaches a thin-walled vessel where oxygen leaves the blood for surrounding tissue. Which vessel is it?
 
-**PT:** Em qual tipo de vaso gases e nutrientes passam entre sangue e tecido?
+**PT:** O sangue chega a um vaso de parede fina onde o oxigênio passa para o tecido. Qual vaso é esse?
 
 - A. Capillary / Capilar **[correta no arquivo; embaralhada no app]**
-- B. Artery / Artéria
-- C. Vein / Veia
+- B. Arteriole / Arteríola
+- C. Venule / Vênula
 
 **Fundamento:** Its thin wall permits exchange with tissues. / Sua parede fina permite trocas com os tecidos.
 
 **Outras alternativas:**
-- B: It carries blood away from the heart. / Leva sangue para fora do coração.
-- C: It carries blood toward the heart. / Leva sangue em direção ao coração.
+- B: The arteriole regulates flow into the capillary bed; exchange occurs chiefly in capillaries. / Regula a entrada no leito capilar; as trocas ocorrem principalmente nos capilares.
+- C: The venule drains the capillary bed rather than being its primary exchange vessel. / Drena o leito capilar, mas não é o principal vaso de troca.
 
 **Fonte:** [OpenStax · trocas capilares](https://openstax.org/books/anatomy-and-physiology-2e/pages/20-3-capillary-exchange)
 
-### B26-010 · sternal-angle · Superavançado
+### H26-010 · hard-sternal-angle · Superavançado
 
-**EN:** The sternal angle marks the junction of the manubrium with which part?
+**EN:** A landmark is palpated where the manubrium meets the next portion of the sternum. Which portion lies inferior to that joint?
 
-**PT:** O ângulo esternal marca a junção do manúbrio com qual parte?
+**PT:** Palpa-se o ponto onde o manúbrio encontra a parte seguinte do esterno. Qual parte fica abaixo dessa junção?
 
 - A. Body of sternum / Corpo do esterno **[correta no arquivo; embaralhada no app]**
 - B. Xiphoid process / Processo xifoide
 - C. Manubrium / Manúbrio
 
-**Fundamento:** It forms the long middle part of the sternum. / Forma a parte média e longa do esterno.
+**Fundamento:** The body of sternum forms the long middle part of the sternum. / Forma a parte média e longa do esterno.
 
 **Outras alternativas:**
-- B: It is the inferior part of the sternum. / É a parte inferior do esterno.
-- C: It is the superior part of the sternum. / É a parte superior do esterno.
+- B: The xiphoid process is the inferior part of the sternum. / É a parte inferior do esterno.
+- C: The manubrium is the superior part of the sternum. / É a parte superior do esterno.
 
 **Fonte:** [OpenStax · caixa torácica](https://openstax.org/books/anatomy-and-physiology/pages/7-4-the-thoracic-cage)
 
-### B26-011 · catecholamine-source · Superavançado
+### H26-011 · hard-catecholamine-source · Superavançado
 
-**EN:** Which structure releases catecholamines during sympathetic activation?
+**EN:** A sympathetic surge releases epinephrine into the bloodstream. Which structure releases it?
 
-**PT:** Qual estrutura libera catecolaminas durante ativação simpática?
+**PT:** Uma ativação simpática libera epinefrina no sangue. Qual estrutura faz essa liberação?
 
 - A. Adrenal medulla / Medula suprarrenal **[correta no arquivo; embaralhada no app]**
-- B. Vagus nerve / Nervo vago
-- C. Thymus / Timo
+- B. Adrenal cortex / Córtex da adrenal
+- C. Sympathetic chain ganglion / Gânglio da cadeia simpática
 
-**Fundamento:** It releases catecholamines during sympathetic activation. / Libera catecolaminas durante ativação simpática.
+**Fundamento:** The adrenal medulla releases catecholamines during sympathetic activation. / Libera catecolaminas durante ativação simpática.
 
 **Outras alternativas:**
-- B: It carries major parasympathetic output to thoracic and abdominal organs. / Conduz importante saída parassimpática para órgãos torácicos e abdominais.
-- C: It supports maturation of T lymphocytes. / Participa da maturação dos linfócitos T.
+- B: The cortex releases steroid hormones rather than epinephrine. / O córtex libera hormônios esteroides, não epinefrina.
+- C: Its neurons relay signals; the adrenal medulla releases epinephrine into blood. / Seus neurônios retransmitem sinais; a medula adrenal libera epinefrina no sangue.
 
 **Fonte:** [OpenStax · sistema nervoso autônomo](https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system)
