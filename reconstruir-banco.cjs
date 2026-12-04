@@ -1,0 +1,13 @@
+const fs=require('fs');
+const path=require('path');
+const {rows,SOURCES_V2}=require('./banco-novo-2026.cjs');
+const template=path.join(__dirname,'app-template.html');
+const target=path.join(__dirname,'dist','index.html');
+const html=fs.readFileSync(template,'utf8');
+const marker='/*__BANK_DATA__*/';
+if(html.split(marker).length!==2)throw Error('Template bank marker missing or duplicated');
+const bankCode=`Object.assign(SOURCES,${JSON.stringify(SOURCES_V2)});\nconst FOCUS_BANK=[];\nBANK.push(...${JSON.stringify(rows)});\n`;
+const output=html.replace(marker+'\n',bankCode);
+if(!output.includes("const HISTORY_KEY='mblex-rounds-v2'")||!output.includes('function mount(html,light=false){hideAnswerPeek();')||output.includes('VARIANT_BANK')||output.includes('const EXTRA_QUESTIONS=')||output.includes('const TRIAL_BANK='))throw Error('Legacy bank remains or history/popup switch failed');
+fs.writeFileSync(target,output,'utf8');
+console.log(`Wrote ${rows.length} original questions to ${target} (${Buffer.byteLength(output)} bytes)`);
