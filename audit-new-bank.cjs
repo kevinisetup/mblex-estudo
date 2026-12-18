@@ -36,6 +36,10 @@ for(const d of Object.keys(counts)){
  const chosen=JSON.parse(vm.runInContext(`JSON.stringify(makeDeck(${JSON.stringify(d)}).map(q=>q.id))`,context));
  if(chosen.length!==counts[d]||new Set(chosen).size!==counts[d])issues.push(d+': filter');
 }
+for(const [filter,domains,expected] of [['weak',['EFE','AVA','ETI'],48],['borderline',['CIN','PRO'],27]]){
+ const selected=JSON.parse(vm.runInContext(`JSON.stringify(makeDeck(${JSON.stringify(filter)}).map(q=>({id:q.id,d:q.d})))`,context));
+ if(selected.length!==expected||new Set(selected.map(q=>q.id)).size!==expected||selected.some(q=>!domains.includes(q.d)))issues.push(filter+': focus filter');
+}
 store.set('mblex-seen-v3',JSON.stringify(['H26-001']));
 const fresh=JSON.parse(vm.runInContext('JSON.stringify(eligibleBank().map(q=>q.id))',context));
 if(fresh.length!==99||fresh.includes('H26-001'))issues.push('seen persistence');
